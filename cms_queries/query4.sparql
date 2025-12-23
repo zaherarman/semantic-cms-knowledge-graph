@@ -1,0 +1,18 @@
+PREFIX ex: <http://utoronto/mie353/zaherarman#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT DISTINCT ?firstName ?lastName
+WHERE {
+  ?prof rdf:type ex:Professor .
+  ?prof ex:firstName "Patrick"^^xsd:string .
+  ?prof ex:lastName "Flores"^^xsd:string .
+
+  ?prof ex:teaches ?offering .
+
+  ?enrollment ex:isEnrollmentFor ?offering .
+
+  ?student ex:hasEnrollment ?enrollment .
+  ?student ex:firstName ?firstName .
+  ?student ex:lastName ?lastName .
+}

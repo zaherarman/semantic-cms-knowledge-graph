@@ -1,0 +1,13 @@
+PREFIX ex: <http://utoronto/mie353/zaherarman#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+SELECT ?firstName ?lastName
+WHERE {
+  ?prof rdf:type ex:Professor .
+  ?prof ex:firstName ?firstName .
+  ?prof ex:lastName ?lastName .
+
+  ?prof ex:teaches ?offering .
+}
+GROUP BY ?prof ?firstName ?lastName
+HAVING (COUNT(?offering) >= 2)

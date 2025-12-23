@@ -1,0 +1,5745 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix ex: <http://utoronto/mie353/zaherarman#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+
+ex:course_civ230 ex:courseCode "civ230" ;
+	ex:courseName "Analytical Methods" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_civ232 ex:courseCode "civ232" ;
+	ex:courseName "Probability" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_csc100 ex:courseCode "csc100" ;
+	ex:courseName "Intro to Computer Science", "Introductrion to Computer Science", "Programming 101" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_ece122 ex:courseCode "ece122" ;
+	ex:courseName "Physics" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_ece1514 ex:courseCode "ece1514" ;
+	ex:courseName "Deep Learning" ;
+	ex:gradCourse "1"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_ece255 ex:courseCode "ece255" ;
+	ex:courseName "Programming Algorithms" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_ece300 ex:courseCode "ece300" ;
+	ex:courseName "Circuits" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_ece322 ex:courseCode "ece322" ;
+	ex:courseName "Circuits II" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_ece330 ex:courseCode "ece330" ;
+	ex:courseName "Statistics" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_edm304 ex:courseCode "edm304" ;
+	ex:courseName "Prevent.Eng.&Soc.Dev" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mat200 ex:courseCode "mat200" ;
+	ex:courseName "Advanced Mathematics" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie100 ex:courseCode "mie100" ;
+	ex:courseName "Dynamics" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie191 ex:courseCode "mie191" ;
+	ex:courseName "Introduction To Mechanical And Industrial Engineering" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie210 ex:courseCode "mie210" ;
+	ex:courseName "Thermodynamics" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie222 ex:courseCode "mie222" ;
+	ex:courseName "Mech.Of Solids I" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie230 ex:courseCode "mie230" ;
+	ex:courseName "Engineering Analysis" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie231 ex:courseCode "mie231" ;
+	ex:courseName "Prob.& Stat.For Eng." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie235 ex:courseCode "mie235" ;
+	ex:courseName "Algorithms Numerical Methods" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie237 ex:courseCode "mie237" ;
+	ex:courseName "Statistics And Design Of Experiment" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie240 ex:courseCode "mie240" ;
+	ex:courseName "Hum.Cent.Syst.Design" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie241 ex:courseCode "mie241" ;
+	ex:courseName "Eng.Design &Graphics" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie253 ex:courseCode "mie253" ;
+	ex:courseName "Data Modelling" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie258 ex:courseCode "mie258" ;
+	ex:courseName "Engineering Economics And Accounting" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie262 ex:courseCode "mie262" ;
+	ex:courseName "Operational Res.I" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie265 ex:courseCode "mie265" ;
+	ex:courseName "Introduction To Systems Engineering" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie270 ex:courseCode "mie270" ;
+	ex:courseName "Fluid Mechanics I" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie301 ex:courseCode "mie301" ;
+	ex:courseName "Kine.&Dynam.Of Mach." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie302 ex:courseCode "mie302" ;
+	ex:courseName "Vibrations" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie310 ex:courseCode "mie310" ;
+	ex:courseName "Thermodynamics" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie311 ex:courseCode "mie311" ;
+	ex:courseName "Ther.Ener.Conversion" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie312 ex:courseCode "mie312" ;
+	ex:courseName "Fluid Mechanics I" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie313 ex:courseCode "mie313" ;
+	ex:courseName "Heat & Mass Transfer" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie320 ex:courseCode "mie320" ;
+	ex:courseName "Mech. Of Solids Ii" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie321 ex:courseCode "mie321" ;
+	ex:courseName "Manufacturing Engin." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie337 ex:courseCode "mie337" ;
+	ex:courseName "Stat.& Exper. Design" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie342 ex:courseCode "mie342" ;
+	ex:courseName "Cir.With Appl.To Mech.Eng.Sys." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie343 ex:courseCode "mie343" ;
+	ex:courseName "Indust.Ergo.& Workpl" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie344 ex:courseCode "mie344" ;
+	ex:courseName "Ergo.Des.Of Info.Sys" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie346 ex:courseCode "mie346" ;
+	ex:courseName "Anal.&Digital Electr.For Mech." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie347 ex:courseCode "mie347" ;
+	ex:courseName "Electromechanical Energy Conv." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie350 ex:courseCode "mie350" ;
+	ex:courseName "Des.&Ana.Of Info.Sys" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie353 ex:courseCode "mie353" ;
+	ex:courseName "Data Modelling" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie354 ex:courseCode "mie354" ;
+	ex:courseName "Info.Sys.Infrastructure I" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie355 ex:courseCode "mie355" ;
+	ex:courseName "Software Eng.& Project Manag." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie358 ex:courseCode "mie358" ;
+	ex:courseName "Eng.Econo.& Account." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie359 ex:courseCode "mie359" ;
+	ex:courseName "Organization Design" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie360 ex:courseCode "mie360" ;
+	ex:courseName "Sys.Modelling & Sim." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie363 ex:courseCode "mie363" ;
+	ex:courseName "Resource &Production Modelling" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie364 ex:courseCode "mie364" ;
+	ex:courseName "Met.Of Qual.Cont.Imp" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie365 ex:courseCode "mie365" ;
+	ex:courseName "Operat. Research Ii" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie372 ex:courseCode "mie372" ;
+	ex:courseName "Control Systems" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie373 ex:courseCode "mie373" ;
+	ex:courseName "Resource & Production Systems" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie374 ex:courseCode "mie374" ;
+	ex:courseName "Eco.Ana.& Dec.Making" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie404 ex:courseCode "mie404" ;
+	ex:courseName "Control Systems I" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie414 ex:courseCode "mie414" ;
+	ex:courseName "App. Fluid Mechanics" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie415 ex:courseCode "mie415" ;
+	ex:courseName "Design For The Environment" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie418 ex:courseCode "mie418" ;
+	ex:courseName "Fluid Mechanics Ii" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie422 ex:courseCode "mie422" ;
+	ex:courseName "Automa.Manufacturing" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie439 ex:courseCode "mie439" ;
+	ex:courseName "Biomechanical Engin." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie440 ex:courseCode "mie440" ;
+	ex:courseName "Mechanical Design: Theory And Methodology" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie441 ex:courseCode "mie441" ;
+	ex:courseName "Comput. Aided Design" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie442 ex:courseCode "mie442" ;
+	ex:courseName "Machine Design" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie444 ex:courseCode "mie444" ;
+	ex:courseName "Mechatronics Prin." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie448 ex:courseCode "mie448" ;
+	ex:courseName "Eng.Psychology &Human Perform." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie449 ex:courseCode "mie449" ;
+	ex:courseName "H/Com.Int.Des.Com.Sy" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie451 ex:courseCode "mie451" ;
+	ex:courseName "Decision Support Sys" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie456 ex:courseCode "mie456" ;
+	ex:courseName "Info.Sys.Infrastructure Ii" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie457 ex:courseCode "mie457" ;
+	ex:courseName "Knowledge Modelling & Manage." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie460 ex:courseCode "mie460" ;
+	ex:courseName "Manufact.& Prod.Sys." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie467 ex:courseCode "mie467" ;
+	ex:courseName "Adv.Operational Res." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie468 ex:courseCode "mie468" ;
+	ex:courseName "Facility Planning" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie469 ex:courseCode "mie469" ;
+	ex:courseName "Reliab.& Maintainability Eng." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie496 ex:courseCode "mie496" ;
+	ex:courseName "Thesis/Design Proj." ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie512 ex:courseCode "mie512" ;
+	ex:courseName "Air Poll.Form.& Con." ;
+	ex:gradCourse "2"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie514 ex:courseCode "mie514" ;
+	ex:courseName "Atmospher.Pollution" ;
+	ex:gradCourse "1"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie515 ex:courseCode "mie515" ;
+	ex:courseName "Alternative Energy Systems" ;
+	ex:gradCourse "2"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie540 ex:courseCode "mie540" ;
+	ex:courseName "Product Design" ;
+	ex:gradCourse "2"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie561 ex:courseCode "mie561" ;
+	ex:courseName "Healthcare Systems" ;
+	ex:gradCourse "2"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie562 ex:courseCode "mie562" ;
+	ex:courseName "Scheduling" ;
+	ex:gradCourse "2"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_mie566 ex:courseCode "mie566" ;
+	ex:courseName "Decision Analysis" ;
+	ex:gradCourse "2"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:course_phy100 ex:courseCode "phy100" ;
+	ex:courseName "Physics I" ;
+	ex:gradCourse "0"^^xsd:boolean ;
+	rdf:type ex:Course .
+
+ex:enr_9000_OFF1 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF1 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9000_OFF48 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF48 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9000_OFF67 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF67 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9000_OFF74 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF74 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9000_OFF79 ex:grade "83"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF79 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9001_OFF116 ex:grade "62"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF116 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9001_OFF148 ex:grade "89"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF148 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9001_OFF151 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF151 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9001_OFF37 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF37 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9001_OFF60 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF60 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9002_OFF106 ex:grade "82"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF106 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9002_OFF135 ex:grade "100"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF135 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9002_OFF31 ex:grade "58"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF31 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9002_OFF32 ex:grade "98"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF32 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9002_OFF41 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF41 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9002_OFF44 ex:grade "62"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF44 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9003_OFF152 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF152 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9003_OFF27 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF27 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9003_OFF34 ex:grade "76"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF34 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9003_OFF35 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF35 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9003_OFF4 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF4 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9003_OFF70 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF70 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9003_OFF8 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF8 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9003_OFF97 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF97 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9004_OFF102 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF102 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9004_OFF144 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF144 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9004_OFF40 ex:grade "86"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF40 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9004_OFF48 ex:grade "97"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF48 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9004_OFF57 ex:grade "52"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF57 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9004_OFF58 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF58 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9004_OFF77 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF77 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9005_OFF110 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF110 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9005_OFF111 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF111 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9005_OFF119 ex:grade "82"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF119 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9005_OFF14 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF14 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9005_OFF15 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF15 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9005_OFF27 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF27 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9005_OFF31 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF31 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9005_OFF34 ex:grade "73"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF34 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9005_OFF44 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF44 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9005_OFF8 ex:grade "86"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF8 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9006_OFF101 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF101 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9006_OFF107 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF107 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9006_OFF18 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF18 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9006_OFF46 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF46 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9006_OFF60 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF60 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9007_OFF125 ex:grade "48"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF125 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9007_OFF129 ex:grade "61"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF129 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9007_OFF134 ex:grade "61"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF134 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9007_OFF140 ex:grade "73"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF140 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9007_OFF146 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF146 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9007_OFF149 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF149 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9007_OFF36 ex:grade "77"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF36 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9007_OFF41 ex:grade "58"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF41 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9007_OFF90 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF90 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9007_OFF91 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF91 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9008_OFF103 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF103 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9008_OFF104 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF104 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9008_OFF106 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF106 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9008_OFF125 ex:grade "86"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF125 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9008_OFF149 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF149 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9008_OFF157 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF157 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9008_OFF59 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF59 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9008_OFF78 ex:grade "62"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF78 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9008_OFF83 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF83 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9008_OFF84 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF84 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9009_OFF0 ex:grade "98"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF0 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9009_OFF142 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF142 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9009_OFF144 ex:grade "87"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF144 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9009_OFF146 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF146 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9009_OFF149 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF149 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9009_OFF157 ex:grade "61"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF157 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9009_OFF159 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF159 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9009_OFF53 ex:grade "100"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF53 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9009_OFF60 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF60 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9010_OFF103 ex:grade "100"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF103 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9010_OFF104 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF104 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9010_OFF134 ex:grade "58"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF134 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9010_OFF54 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF54 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9010_OFF65 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF65 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9010_OFF68 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF68 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9010_OFF83 ex:grade "79"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF83 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9011_OFF17 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF17 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9011_OFF25 ex:grade "86"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF25 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9011_OFF51 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF51 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9011_OFF52 ex:grade "78"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF52 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9011_OFF71 ex:grade "76"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF71 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9012_OFF138 ex:grade "48"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF138 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9012_OFF14 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF14 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9012_OFF31 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF31 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9012_OFF41 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF41 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9012_OFF44 ex:grade "79"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF44 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9012_OFF83 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF83 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9012_OFF89 ex:grade "53"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF89 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9012_OFF99 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF99 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9013_OFF10 ex:grade "92"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF10 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9013_OFF142 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF142 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9013_OFF15 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF15 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9013_OFF155 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF155 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9013_OFF28 ex:grade "76"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF28 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9013_OFF29 ex:grade "52"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF29 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9013_OFF55 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF55 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9013_OFF66 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF66 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9013_OFF73 ex:grade "92"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF73 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9013_OFF93 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF93 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9014_OFF114 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF114 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9014_OFF130 ex:grade "62"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF130 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9014_OFF52 ex:grade "87"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF52 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9014_OFF6 ex:grade "77"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF6 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9014_OFF93 ex:grade "97"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF93 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9015_OFF107 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF107 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9015_OFF12 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF12 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9015_OFF120 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF120 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9015_OFF131 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF131 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9015_OFF132 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF132 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9015_OFF14 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF14 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9015_OFF25 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF25 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9015_OFF37 ex:grade "67"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF37 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9015_OFF90 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF90 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9016_OFF130 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF130 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9016_OFF18 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF18 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9016_OFF39 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF39 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9016_OFF40 ex:grade "89"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF40 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9016_OFF49 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF49 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9016_OFF56 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF56 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9016_OFF8 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF8 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9017_OFF100 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF100 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9017_OFF103 ex:grade "82"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF103 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9017_OFF156 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF156 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9017_OFF47 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF47 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9017_OFF9 ex:grade "52"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF9 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9018_OFF118 ex:grade "86"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF118 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9018_OFF150 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF150 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9018_OFF158 ex:grade "61"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF158 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9018_OFF21 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF21 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9018_OFF36 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF36 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9018_OFF49 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF49 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9018_OFF63 ex:grade "62"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF63 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9019_OFF10 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF10 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9019_OFF120 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF120 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9019_OFF139 ex:grade "84"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF139 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9019_OFF155 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF155 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9019_OFF17 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF17 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9019_OFF42 ex:grade "61"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF42 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9019_OFF63 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF63 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9019_OFF66 ex:grade "87"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF66 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9019_OFF83 ex:grade "76"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF83 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9020_OFF102 ex:grade "76"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF102 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9020_OFF126 ex:grade "78"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF126 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9020_OFF135 ex:grade "61"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF135 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9020_OFF137 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF137 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9020_OFF37 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF37 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9020_OFF53 ex:grade "67"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF53 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9020_OFF9 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF9 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9021_OFF105 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF105 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9021_OFF122 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF122 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9021_OFF157 ex:grade "62"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF157 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9021_OFF40 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF40 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9021_OFF49 ex:grade "78"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF49 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9021_OFF69 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF69 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9021_OFF97 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF97 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9022_OFF10 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF10 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9022_OFF110 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF110 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9022_OFF13 ex:grade "83"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF13 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9022_OFF136 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF136 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9022_OFF142 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF142 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9022_OFF145 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF145 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9022_OFF26 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF26 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9022_OFF50 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF50 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9022_OFF65 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF65 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9023_OFF109 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF109 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9023_OFF122 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF122 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9023_OFF142 ex:grade "59"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF142 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9023_OFF151 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF151 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9023_OFF66 ex:grade "84"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF66 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9023_OFF84 ex:grade "58"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF84 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9023_OFF87 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF87 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9023_OFF9 ex:grade "97"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF9 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9024_OFF122 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF122 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9024_OFF14 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF14 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9024_OFF42 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF42 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9024_OFF44 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF44 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9024_OFF50 ex:grade "87"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF50 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9024_OFF82 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF82 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9025_OFF106 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF106 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9025_OFF139 ex:grade "89"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF139 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9025_OFF142 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF142 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9025_OFF15 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF15 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9025_OFF30 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF30 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9025_OFF41 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF41 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9025_OFF46 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF46 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9025_OFF5 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF5 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9026_OFF136 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF136 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9026_OFF138 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF138 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9026_OFF143 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF143 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9026_OFF56 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF56 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9026_OFF66 ex:grade "73"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF66 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9026_OFF86 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF86 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9026_OFF88 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF88 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9026_OFF97 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF97 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9027_OFF124 ex:grade "86"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF124 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9027_OFF135 ex:grade "73"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF135 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9027_OFF29 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF29 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9027_OFF52 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF52 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9027_OFF67 ex:grade "58"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF67 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9027_OFF69 ex:grade "78"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF69 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9027_OFF86 ex:grade "79"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF86 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9028_OFF129 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF129 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9028_OFF137 ex:grade "92"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF137 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9028_OFF65 ex:grade "53"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF65 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9028_OFF78 ex:grade "48"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF78 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9028_OFF90 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF90 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9028_OFF93 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF93 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9029_OFF0 ex:grade "48"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF0 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9029_OFF136 ex:grade "83"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF136 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9029_OFF149 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF149 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9029_OFF158 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF158 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9029_OFF18 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF18 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9029_OFF38 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF38 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9029_OFF77 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF77 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9029_OFF88 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF88 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9029_OFF90 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF90 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9029_OFF94 ex:grade "52"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF94 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9030_OFF138 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF138 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9030_OFF154 ex:grade "98"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF154 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9030_OFF160 ex:grade "89"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF160 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9030_OFF28 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF28 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9030_OFF58 ex:grade "82"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF58 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9031_OFF103 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF103 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9031_OFF159 ex:grade "78"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF159 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9031_OFF34 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF34 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9031_OFF71 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF71 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9031_OFF99 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF99 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9032_OFF105 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF105 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9032_OFF107 ex:grade "87"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF107 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9032_OFF140 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF140 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9032_OFF151 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF151 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9032_OFF160 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF160 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9032_OFF46 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF46 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9033_OFF157 ex:grade "62"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF157 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9033_OFF158 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF158 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9033_OFF45 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF45 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9033_OFF6 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF6 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9033_OFF66 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF66 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9033_OFF83 ex:grade "58"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF83 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9034_OFF105 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF105 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9034_OFF138 ex:grade "52"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF138 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9034_OFF158 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF158 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9034_OFF160 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF160 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9034_OFF42 ex:grade "59"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF42 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9034_OFF57 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF57 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9034_OFF67 ex:grade "82"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF67 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9034_OFF87 ex:grade "98"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF87 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9034_OFF97 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF97 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9035_OFF100 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF100 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9035_OFF104 ex:grade "83"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF104 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9035_OFF123 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF123 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9035_OFF140 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF140 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9035_OFF47 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF47 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9035_OFF60 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF60 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9035_OFF92 ex:grade "76"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF92 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9036_OFF113 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF113 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9036_OFF121 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF121 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9036_OFF35 ex:grade "76"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF35 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9036_OFF44 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF44 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9036_OFF45 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF45 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9037_OFF151 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF151 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9037_OFF152 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF152 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9037_OFF155 ex:grade "86"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF155 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9037_OFF26 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF26 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9037_OFF38 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF38 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9037_OFF55 ex:grade "79"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF55 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9037_OFF68 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF68 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9037_OFF91 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF91 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9038_OFF102 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF102 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9038_OFF129 ex:grade "92"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF129 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9038_OFF37 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF37 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9038_OFF55 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF55 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9038_OFF95 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF95 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9039_OFF111 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF111 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9039_OFF150 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF150 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9039_OFF36 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF36 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9039_OFF4 ex:grade "58"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF4 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9039_OFF46 ex:grade "87"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF46 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9039_OFF51 ex:grade "48"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF51 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9039_OFF52 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF52 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9039_OFF53 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF53 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9039_OFF63 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF63 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9040_OFF109 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF109 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9040_OFF115 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF115 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9040_OFF131 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF131 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9040_OFF16 ex:grade "78"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF16 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9040_OFF28 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF28 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9040_OFF34 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF34 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9040_OFF67 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF67 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9040_OFF72 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF72 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9040_OFF90 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF90 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9040_OFF95 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF95 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9041_OFF101 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF101 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9041_OFF153 ex:grade "76"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF153 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9041_OFF36 ex:grade "58"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF36 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9041_OFF38 ex:grade "83"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF38 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9041_OFF45 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF45 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9041_OFF46 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF46 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9041_OFF92 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF92 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9042_OFF125 ex:grade "61"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF125 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9042_OFF133 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF133 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9042_OFF136 ex:grade "100"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF136 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9042_OFF157 ex:grade "67"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF157 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9042_OFF21 ex:grade "52"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF21 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9042_OFF51 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF51 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9042_OFF70 ex:grade "62"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF70 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9042_OFF75 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF75 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9042_OFF80 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF80 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9042_OFF81 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF81 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9043_OFF144 ex:grade "61"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF144 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9043_OFF150 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF150 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9043_OFF27 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF27 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9043_OFF52 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF52 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9043_OFF87 ex:grade "97"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF87 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9044_OFF141 ex:grade "79"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF141 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9044_OFF158 ex:grade "78"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF158 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9044_OFF20 ex:grade "92"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF20 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9044_OFF25 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF25 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9044_OFF40 ex:grade "82"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF40 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9044_OFF44 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF44 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9044_OFF54 ex:grade "62"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF54 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9044_OFF93 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF93 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9045_OFF127 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF127 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9045_OFF142 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF142 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9045_OFF144 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF144 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9045_OFF29 ex:grade "92"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF29 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9045_OFF68 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF68 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9045_OFF8 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF8 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9046_OFF11 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF11 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9046_OFF119 ex:grade "97"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF119 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9046_OFF129 ex:grade "61"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF129 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9046_OFF132 ex:grade "79"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF132 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9046_OFF147 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF147 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9046_OFF161 ex:grade "100"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF161 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9046_OFF30 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF30 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9046_OFF44 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF44 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9046_OFF51 ex:grade "82"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF51 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9047_OFF103 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF103 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9047_OFF104 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF104 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9047_OFF137 ex:grade "83"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF137 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9047_OFF146 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF146 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9047_OFF159 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF159 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9047_OFF82 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF82 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9047_OFF96 ex:grade "77"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF96 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9048_OFF156 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF156 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9048_OFF159 ex:grade "78"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF159 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9048_OFF18 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF18 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9048_OFF19 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF19 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9048_OFF34 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF34 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9048_OFF86 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF86 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9048_OFF9 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF9 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9048_OFF91 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF91 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9049_OFF109 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF109 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9049_OFF113 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF113 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9049_OFF118 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF118 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9049_OFF128 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF128 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9049_OFF130 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF130 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9049_OFF136 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF136 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9049_OFF147 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF147 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9049_OFF66 ex:grade "100"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF66 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9049_OFF69 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF69 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9049_OFF87 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF87 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9050_OFF102 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF102 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9050_OFF104 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF104 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9050_OFF129 ex:grade "52"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF129 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9050_OFF52 ex:grade "52"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF52 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9050_OFF61 ex:grade "73"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF61 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9050_OFF71 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF71 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9051_OFF18 ex:grade "83"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF18 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9051_OFF33 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF33 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9051_OFF46 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF46 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9051_OFF6 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF6 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9051_OFF65 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF65 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9051_OFF84 ex:grade "79"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF84 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9051_OFF95 ex:grade "59"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF95 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9052_OFF135 ex:grade "78"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF135 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9052_OFF144 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF144 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9052_OFF148 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF148 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9052_OFF39 ex:grade "59"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF39 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9052_OFF85 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF85 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9053_OFF0 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF0 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9053_OFF105 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF105 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9053_OFF142 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF142 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9053_OFF151 ex:grade "58"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF151 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9053_OFF152 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF152 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9053_OFF23 ex:grade "84"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF23 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9053_OFF25 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF25 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9053_OFF4 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF4 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9053_OFF52 ex:grade "100"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF52 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9053_OFF77 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF77 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9054_OFF113 ex:grade "92"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF113 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9054_OFF116 ex:grade "79"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF116 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9054_OFF119 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF119 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9054_OFF142 ex:grade "59"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF142 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9054_OFF30 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF30 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9054_OFF54 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF54 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9054_OFF71 ex:grade "78"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF71 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9054_OFF78 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF78 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9055_OFF104 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF104 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9055_OFF12 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF12 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9055_OFF123 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF123 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9055_OFF124 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF124 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9055_OFF134 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF134 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9055_OFF136 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF136 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9055_OFF14 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF14 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9055_OFF18 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF18 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9055_OFF48 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF48 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9055_OFF81 ex:grade "79"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF81 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9056_OFF11 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF11 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9056_OFF110 ex:grade "52"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF110 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9056_OFF119 ex:grade "100"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF119 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9056_OFF158 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF158 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9056_OFF16 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF16 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9056_OFF24 ex:grade "53"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF24 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9056_OFF26 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF26 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9056_OFF7 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF7 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9057_OFF135 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF135 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9057_OFF149 ex:grade "100"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF149 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9057_OFF28 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF28 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9057_OFF70 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF70 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9057_OFF76 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF76 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9057_OFF78 ex:grade "89"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF78 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9057_OFF9 ex:grade "83"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF9 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9057_OFF92 ex:grade "58"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF92 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9057_OFF96 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF96 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9058_OFF109 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF109 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9058_OFF11 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF11 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9058_OFF117 ex:grade "67"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF117 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9058_OFF41 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF41 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9058_OFF44 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF44 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9058_OFF49 ex:grade "98"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF49 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9058_OFF54 ex:grade "77"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF54 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9058_OFF81 ex:grade "86"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF81 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9058_OFF91 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF91 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9058_OFF96 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF96 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9059_OFF105 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF105 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9059_OFF111 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF111 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9059_OFF118 ex:grade "83"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF118 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9059_OFF129 ex:grade "97"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF129 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9059_OFF130 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF130 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9059_OFF149 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF149 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9059_OFF20 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF20 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9059_OFF40 ex:grade "100"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF40 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9059_OFF7 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF7 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9059_OFF82 ex:grade "53"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF82 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9060_OFF120 ex:grade "89"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF120 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9060_OFF13 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF13 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9060_OFF133 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF133 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9060_OFF32 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF32 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9060_OFF33 ex:grade "59"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF33 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9060_OFF44 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF44 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9060_OFF47 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF47 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9060_OFF94 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF94 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9061_OFF138 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF138 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9061_OFF159 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF159 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9061_OFF34 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF34 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9061_OFF8 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF8 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9061_OFF83 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF83 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9061_OFF88 ex:grade "97"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF88 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9062_OFF101 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF101 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9062_OFF133 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF133 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9062_OFF139 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF139 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9062_OFF160 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF160 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9062_OFF55 ex:grade "48"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF55 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9062_OFF6 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF6 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9062_OFF8 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF8 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9062_OFF92 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF92 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9062_OFF94 ex:grade "76"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF94 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9063_OFF124 ex:grade "82"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF124 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9063_OFF153 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF153 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9063_OFF157 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF157 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9063_OFF27 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF27 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9063_OFF50 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF50 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9063_OFF51 ex:grade "83"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF51 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9063_OFF73 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF73 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9063_OFF81 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF81 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9063_OFF95 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF95 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9064_OFF150 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF150 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9064_OFF24 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF24 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9064_OFF5 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF5 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9064_OFF68 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF68 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9064_OFF78 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF78 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9064_OFF93 ex:grade "89"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF93 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9064_OFF97 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF97 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9065_OFF11 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF11 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9065_OFF119 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF119 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9065_OFF144 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF144 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9065_OFF57 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF57 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9065_OFF82 ex:grade "73"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF82 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9066_OFF103 ex:grade "87"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF103 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9066_OFF134 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF134 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9066_OFF153 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF153 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9066_OFF28 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF28 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9066_OFF45 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF45 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9066_OFF75 ex:grade "82"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF75 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9066_OFF83 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF83 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9066_OFF91 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF91 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9066_OFF95 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF95 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9067_OFF104 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF104 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9067_OFF39 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF39 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9067_OFF50 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF50 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9067_OFF73 ex:grade "84"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF73 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9067_OFF77 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF77 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9067_OFF81 ex:grade "92"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF81 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9068_OFF120 ex:grade "59"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF120 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9068_OFF122 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF122 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9068_OFF137 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF137 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9068_OFF148 ex:grade "77"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF148 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9068_OFF42 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF42 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9069_OFF105 ex:grade "92"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF105 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9069_OFF107 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF107 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9069_OFF134 ex:grade "100"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF134 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9069_OFF147 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF147 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9069_OFF57 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF57 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9070_OFF111 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF111 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9070_OFF134 ex:grade "58"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF134 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9070_OFF155 ex:grade "89"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF155 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9070_OFF28 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF28 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9070_OFF42 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF42 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9070_OFF65 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF65 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9070_OFF94 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF94 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9071_OFF144 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF144 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9071_OFF154 ex:grade "61"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF154 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9071_OFF40 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF40 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9071_OFF42 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF42 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9071_OFF56 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF56 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9071_OFF69 ex:grade "53"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF69 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9071_OFF71 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF71 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9071_OFF72 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF72 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9071_OFF76 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF76 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9072_OFF126 ex:grade "59"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF126 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9072_OFF132 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF132 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9072_OFF19 ex:grade "100"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF19 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9072_OFF58 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF58 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9072_OFF69 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF69 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9072_OFF84 ex:grade "97"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF84 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9073_OFF105 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF105 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9073_OFF109 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF109 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9073_OFF126 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF126 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9073_OFF48 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF48 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9073_OFF50 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF50 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9073_OFF52 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF52 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9073_OFF64 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF64 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9073_OFF66 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF66 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9074_OFF10 ex:grade "94"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF10 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9074_OFF113 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF113 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9074_OFF131 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF131 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9074_OFF43 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF43 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9074_OFF59 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF59 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9074_OFF96 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF96 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9075_OFF102 ex:grade "73"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF102 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9075_OFF11 ex:grade "53"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF11 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9075_OFF122 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF122 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9075_OFF15 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF15 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9075_OFF16 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF16 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9075_OFF23 ex:grade "83"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF23 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9075_OFF29 ex:grade "97"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF29 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9075_OFF6 ex:grade "87"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF6 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9075_OFF87 ex:grade "63"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF87 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9075_OFF97 ex:grade "76"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF97 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9076_OFF1 ex:grade "87"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF1 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9076_OFF102 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF102 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9076_OFF18 ex:grade "53"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF18 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9076_OFF19 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF19 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9076_OFF31 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF31 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9076_OFF44 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF44 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9076_OFF8 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF8 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9076_OFF95 ex:grade "77"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF95 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9077_OFF41 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF41 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9077_OFF43 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF43 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9077_OFF66 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF66 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9077_OFF7 ex:grade "84"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF7 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9077_OFF77 ex:grade "53"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF77 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9077_OFF79 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF79 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9077_OFF92 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF92 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9078_OFF0 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF0 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9078_OFF150 ex:grade "92"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF150 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9078_OFF16 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF16 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9078_OFF17 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF17 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9078_OFF71 ex:grade "87"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF71 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9079_OFF11 ex:grade "89"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF11 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9079_OFF111 ex:grade "61"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF111 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9079_OFF117 ex:grade "81"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF117 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9079_OFF13 ex:grade "97"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF13 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9079_OFF154 ex:grade "58"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF154 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9079_OFF155 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF155 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9079_OFF16 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF16 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9079_OFF4 ex:grade "92"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF4 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9079_OFF47 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF47 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9079_OFF51 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF51 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9080_OFF101 ex:grade "73"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF101 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9080_OFF108 ex:grade "97"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF108 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9080_OFF127 ex:grade "76"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF127 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9080_OFF149 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF149 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9080_OFF22 ex:grade "98"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF22 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9080_OFF41 ex:grade "62"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF41 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9080_OFF85 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF85 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9080_OFF90 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF90 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9080_OFF98 ex:grade "98"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF98 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9081_OFF10 ex:grade "62"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF10 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9081_OFF105 ex:grade "52"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF105 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9081_OFF155 ex:grade "91"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF155 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9081_OFF24 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF24 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9081_OFF81 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF81 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9082_OFF125 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF125 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9082_OFF128 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF128 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9082_OFF148 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF148 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9082_OFF63 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF63 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9082_OFF9 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF9 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9082_OFF96 ex:grade "77"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF96 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9083_OFF1 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF1 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9083_OFF6 ex:grade "69"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF6 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9083_OFF73 ex:grade "53"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF73 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9083_OFF81 ex:grade "97"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF81 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9083_OFF94 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF94 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9084_OFF107 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF107 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9084_OFF123 ex:grade "78"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF123 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9084_OFF128 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF128 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9084_OFF129 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF129 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9084_OFF132 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF132 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9084_OFF145 ex:grade "89"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF145 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9084_OFF154 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF154 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9084_OFF17 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF17 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9084_OFF83 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF83 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9085_OFF123 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF123 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9085_OFF124 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF124 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9085_OFF23 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF23 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9085_OFF79 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF79 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9085_OFF94 ex:grade "68"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF94 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9086_OFF144 ex:grade "79"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF144 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9086_OFF149 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF149 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9086_OFF3 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF3 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9086_OFF42 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF42 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9086_OFF44 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF44 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9086_OFF54 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF54 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9087_OFF151 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF151 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9087_OFF157 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF157 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9087_OFF58 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF58 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9087_OFF74 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF74 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9087_OFF96 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF96 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9087_OFF97 ex:grade "98"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF97 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9088_OFF126 ex:grade "56"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF126 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9088_OFF133 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF133 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9088_OFF144 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF144 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9088_OFF153 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF153 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9088_OFF17 ex:grade "99"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF17 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9088_OFF22 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF22 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9089_OFF13 ex:grade "67"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF13 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9089_OFF135 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF135 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9089_OFF137 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF137 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9089_OFF26 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF26 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9089_OFF39 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF39 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9089_OFF58 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF58 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9089_OFF59 ex:grade "62"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF59 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9089_OFF71 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF71 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9089_OFF88 ex:grade "79"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF88 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9090_OFF102 ex:grade "86"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF102 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9090_OFF11 ex:grade "95"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF11 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9090_OFF126 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF126 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9090_OFF15 ex:grade "53"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF15 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9090_OFF20 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF20 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9090_OFF59 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF59 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9090_OFF62 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF62 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9090_OFF92 ex:grade "98"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF92 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9090_OFF95 ex:grade "79"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF95 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9090_OFF96 ex:grade "98"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF96 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9091_OFF108 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF108 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9091_OFF117 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF117 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9091_OFF14 ex:grade "75"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF14 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9091_OFF141 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF141 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9091_OFF57 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF57 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9091_OFF77 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF77 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9092_OFF139 ex:grade "74"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF139 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9092_OFF53 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF53 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9092_OFF54 ex:grade "60"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF54 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9092_OFF55 ex:grade "82"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF55 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9092_OFF8 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF8 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9092_OFF99 ex:grade "51"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF99 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9093_OFF1 ex:grade "53"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF1 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9093_OFF11 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF11 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9093_OFF114 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF114 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9093_OFF118 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF118 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9093_OFF14 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF14 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9093_OFF142 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF142 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9093_OFF23 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF23 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9093_OFF3 ex:grade "77"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF3 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9093_OFF57 ex:grade "48"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF57 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9093_OFF58 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF58 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9094_OFF130 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF130 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9094_OFF143 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF143 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9094_OFF2 ex:grade "57"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF2 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9094_OFF23 ex:grade "77"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF23 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9094_OFF86 ex:grade "71"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF86 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9094_OFF90 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF90 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9094_OFF93 ex:grade "88"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF93 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9095_OFF102 ex:grade "86"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF102 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9095_OFF133 ex:grade "82"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF133 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9095_OFF149 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF149 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9095_OFF155 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF155 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9095_OFF158 ex:grade "92"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF158 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9095_OFF26 ex:grade "78"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF26 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9095_OFF42 ex:grade "82"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF42 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9095_OFF70 ex:grade "87"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF70 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9095_OFF93 ex:grade "53"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF93 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9095_OFF94 ex:grade "90"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF94 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9096_OFF110 ex:grade "96"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF110 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9096_OFF137 ex:grade "55"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF137 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9096_OFF154 ex:grade "62"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF154 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9096_OFF26 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF26 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9096_OFF33 ex:grade "73"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF33 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9096_OFF52 ex:grade "50"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF52 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9097_OFF0 ex:grade "89"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF0 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9097_OFF118 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF118 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9097_OFF139 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF139 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9097_OFF140 ex:grade "58"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF140 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9097_OFF61 ex:grade "79"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF61 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9097_OFF71 ex:grade "80"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF71 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9097_OFF9 ex:grade "49"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF9 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9097_OFF90 ex:grade "54"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF90 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9097_OFF91 ex:grade "70"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF91 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9098_OFF1 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF1 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9098_OFF125 ex:grade "64"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF125 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9098_OFF142 ex:grade "59"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF142 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9098_OFF23 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF23 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9098_OFF30 ex:grade "93"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF30 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9098_OFF55 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF55 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9098_OFF88 ex:grade "53"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF88 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9099_OFF115 ex:grade "52"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF115 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9099_OFF117 ex:grade "65"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF117 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9099_OFF129 ex:grade "89"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF129 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9099_OFF133 ex:grade "76"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF133 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9099_OFF137 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF137 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9099_OFF159 ex:grade "66"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF159 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9099_OFF20 ex:grade "84"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF20 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9099_OFF56 ex:grade "85"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF56 ;
+	rdf:type ex:Enrollment .
+
+ex:enr_9099_OFF88 ex:grade "72"^^xsd:integer ;
+	ex:isEnrollmentFor ex:off_OFF88 ;
+	rdf:type ex:Enrollment .
+
+ex:off_OFF0 ex:definedBy ex:course_civ230 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF1 ex:definedBy ex:course_civ232 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF10 ex:definedBy ex:course_mie191 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF100 ex:definedBy ex:course_phy100 ;
+	ex:hostedBy ex:uni_UW01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF101 ex:definedBy ex:course_mie344 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF102 ex:definedBy ex:course_mie439 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF103 ex:definedBy ex:course_mat200 ;
+	ex:hostedBy ex:uni_UT02 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF104 ex:definedBy ex:course_mie222 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF105 ex:definedBy ex:course_ece255 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF106 ex:definedBy ex:course_mie241 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF107 ex:definedBy ex:course_mie312 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF108 ex:definedBy ex:course_mie373 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF109 ex:definedBy ex:course_mie449 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF11 ex:definedBy ex:course_mie210 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF110 ex:definedBy ex:course_mie515 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF111 ex:definedBy ex:course_mie469 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF112 ex:definedBy ex:course_mie562 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF113 ex:definedBy ex:course_mie320 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF114 ex:definedBy ex:course_mie342 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF115 ex:definedBy ex:course_mie210 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF116 ex:definedBy ex:course_mie460 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF117 ex:definedBy ex:course_mie467 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF118 ex:definedBy ex:course_mie321 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF119 ex:definedBy ex:course_mie561 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF12 ex:definedBy ex:course_mie222 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF120 ex:definedBy ex:course_mie100 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF121 ex:definedBy ex:course_mie468 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF122 ex:definedBy ex:course_ece300 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF123 ex:definedBy ex:course_mie358 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF124 ex:definedBy ex:course_mie365 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF125 ex:definedBy ex:course_mie237 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF126 ex:definedBy ex:course_mie363 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF127 ex:definedBy ex:course_mie343 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF128 ex:definedBy ex:course_ece330 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF129 ex:definedBy ex:course_csc100 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF13 ex:definedBy ex:course_mie230 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF130 ex:definedBy ex:course_mie311 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF131 ex:definedBy ex:course_mie253 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF132 ex:definedBy ex:course_phy100 ;
+	ex:hostedBy ex:uni_UO01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF133 ex:definedBy ex:course_mie302 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF134 ex:definedBy ex:course_mie415 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF135 ex:definedBy ex:course_mie230 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF136 ex:definedBy ex:course_mie301 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF137 ex:definedBy ex:course_ece1514 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF138 ex:definedBy ex:course_mie240 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF139 ex:definedBy ex:course_mie350 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF14 ex:definedBy ex:course_mie231 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF140 ex:definedBy ex:course_edm304 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF141 ex:definedBy ex:course_phy100 ;
+	ex:hostedBy ex:uni_UT02 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF142 ex:definedBy ex:course_ece322 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF143 ex:definedBy ex:course_mie456 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF144 ex:definedBy ex:course_mie346 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF145 ex:definedBy ex:course_mat200 ;
+	ex:hostedBy ex:uni_UW01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF146 ex:definedBy ex:course_phy100 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF147 ex:definedBy ex:course_mie418 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF148 ex:definedBy ex:course_mie359 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF149 ex:definedBy ex:course_mie374 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF15 ex:definedBy ex:course_mie235 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF150 ex:definedBy ex:course_mie364 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF151 ex:definedBy ex:course_mie448 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF152 ex:definedBy ex:course_mat200 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF153 ex:definedBy ex:course_mie235 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF154 ex:definedBy ex:course_mie514 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF155 ex:definedBy ex:course_mie355 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF156 ex:definedBy ex:course_mie441 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF157 ex:definedBy ex:course_mie372 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF158 ex:definedBy ex:course_csc100 ;
+	ex:hostedBy ex:uni_UW01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF159 ex:definedBy ex:course_mie440 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF16 ex:definedBy ex:course_mie237 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF160 ex:definedBy ex:course_mie337 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF161 ex:definedBy ex:course_csc100 ;
+	ex:hostedBy ex:uni_UT02 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF17 ex:definedBy ex:course_mie240 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF18 ex:definedBy ex:course_mie241 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF19 ex:definedBy ex:course_mie253 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF2 ex:definedBy ex:course_ece122 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF20 ex:definedBy ex:course_mie258 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF21 ex:definedBy ex:course_mie262 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF22 ex:definedBy ex:course_mie265 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF23 ex:definedBy ex:course_mie270 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF24 ex:definedBy ex:course_mie301 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF25 ex:definedBy ex:course_mie302 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF26 ex:definedBy ex:course_mie310 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF27 ex:definedBy ex:course_mie311 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF28 ex:definedBy ex:course_mie312 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF29 ex:definedBy ex:course_mie313 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF3 ex:definedBy ex:course_ece1514 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF30 ex:definedBy ex:course_mie320 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF31 ex:definedBy ex:course_mie321 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF32 ex:definedBy ex:course_mie337 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF33 ex:definedBy ex:course_mie342 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF34 ex:definedBy ex:course_mie343 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF35 ex:definedBy ex:course_mie344 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF36 ex:definedBy ex:course_mie346 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF37 ex:definedBy ex:course_mie347 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF38 ex:definedBy ex:course_mie350 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF39 ex:definedBy ex:course_mie353 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF4 ex:definedBy ex:course_ece255 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF40 ex:definedBy ex:course_mie354 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF41 ex:definedBy ex:course_mie355 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF42 ex:definedBy ex:course_mie358 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF43 ex:definedBy ex:course_mie359 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF44 ex:definedBy ex:course_mie360 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF45 ex:definedBy ex:course_mie363 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF46 ex:definedBy ex:course_mie364 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF47 ex:definedBy ex:course_mie365 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF48 ex:definedBy ex:course_mie372 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF49 ex:definedBy ex:course_mie373 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF5 ex:definedBy ex:course_ece300 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF50 ex:definedBy ex:course_mie374 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF51 ex:definedBy ex:course_mie404 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF52 ex:definedBy ex:course_mie414 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF53 ex:definedBy ex:course_mie415 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF54 ex:definedBy ex:course_mie418 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF55 ex:definedBy ex:course_mie422 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF56 ex:definedBy ex:course_mie439 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF57 ex:definedBy ex:course_mie440 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF58 ex:definedBy ex:course_mie441 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF59 ex:definedBy ex:course_mie442 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF6 ex:definedBy ex:course_ece322 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF60 ex:definedBy ex:course_mie444 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF61 ex:definedBy ex:course_mie448 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF62 ex:definedBy ex:course_mie449 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF63 ex:definedBy ex:course_mie451 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF64 ex:definedBy ex:course_mie456 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF65 ex:definedBy ex:course_mie457 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF66 ex:definedBy ex:course_mie460 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF67 ex:definedBy ex:course_mie467 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF68 ex:definedBy ex:course_mie468 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF69 ex:definedBy ex:course_mie469 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF7 ex:definedBy ex:course_ece330 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF70 ex:definedBy ex:course_mie496 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF71 ex:definedBy ex:course_mie512 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF72 ex:definedBy ex:course_mie514 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF73 ex:definedBy ex:course_mie515 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF74 ex:definedBy ex:course_mie540 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF75 ex:definedBy ex:course_mie561 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF76 ex:definedBy ex:course_mie562 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF77 ex:definedBy ex:course_mie566 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF78 ex:definedBy ex:course_csc100 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF79 ex:definedBy ex:course_csc100 ;
+	ex:hostedBy ex:uni_UW01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF8 ex:definedBy ex:course_edm304 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF80 ex:definedBy ex:course_mat200 ;
+	ex:hostedBy ex:uni_UW01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF81 ex:definedBy ex:course_phy100 ;
+	ex:hostedBy ex:uni_UW01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF82 ex:definedBy ex:course_csc100 ;
+	ex:hostedBy ex:uni_UO01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF83 ex:definedBy ex:course_mat200 ;
+	ex:hostedBy ex:uni_UO01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF84 ex:definedBy ex:course_phy100 ;
+	ex:hostedBy ex:uni_UO01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF85 ex:definedBy ex:course_csc100 ;
+	ex:hostedBy ex:uni_UT02 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF86 ex:definedBy ex:course_mat200 ;
+	ex:hostedBy ex:uni_UT02 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF87 ex:definedBy ex:course_phy100 ;
+	ex:hostedBy ex:uni_UT02 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF88 ex:definedBy ex:course_mat200 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF89 ex:definedBy ex:course_phy100 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF9 ex:definedBy ex:course_mie100 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2024"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF90 ex:definedBy ex:course_mie354 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF91 ex:definedBy ex:course_mie265 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF92 ex:definedBy ex:course_mie422 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF93 ex:definedBy ex:course_mie496 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF94 ex:definedBy ex:course_civ230 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF95 ex:definedBy ex:course_mie310 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF96 ex:definedBy ex:course_mie353 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF97 ex:definedBy ex:course_mie457 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF98 ex:definedBy ex:course_mie191 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:off_OFF99 ex:definedBy ex:course_mie360 ;
+	ex:hostedBy ex:uni_UT01 ;
+	ex:year "2025"^^xsd:integer ;
+	rdf:type ex:Offering .
+
+ex:prof_6000 ex:email "Samuel_Reed@UofT.com" ;
+	ex:firstName "Samuel" ;
+	ex:lastName "Reed" ;
+	ex:office "KM337" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6001 ex:email "Andrew_Li@UofT.com" ;
+	ex:firstName "Andrew" ;
+	ex:lastName "Li" ;
+	ex:office "WD949" ;
+	ex:teaches ex:off_OFF11 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6002 ex:email "William_Thomas@UofT.com" ;
+	ex:firstName "William" ;
+	ex:lastName "Thomas" ;
+	ex:office "KP323" ;
+	ex:teaches ex:off_OFF160 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6003 ex:email "Alexander_Turner@UofT.com" ;
+	ex:firstName "Alexander" ;
+	ex:lastName "Turner" ;
+	ex:office "LQ819" ;
+	ex:teaches ex:off_OFF124, ex:off_OFF6, ex:off_OFF76 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6004 ex:email "Mary_Garcia@UofT.com" ;
+	ex:firstName "Mary" ;
+	ex:lastName "Garcia" ;
+	ex:office "PD138" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6005 ex:email "Samuel_Allen@UofT.com" ;
+	ex:firstName "Samuel" ;
+	ex:lastName "Allen" ;
+	ex:office "AR730" ;
+	ex:teaches ex:off_OFF39, ex:off_OFF91 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6006 ex:email "Brian_King@UofT.com" ;
+	ex:firstName "Brian" ;
+	ex:lastName "King" ;
+	ex:office "YI109" ;
+	ex:teaches ex:off_OFF119, ex:off_OFF97 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6007 ex:email "Jose_Gray@UofT.com" ;
+	ex:firstName "Jose" ;
+	ex:lastName "Gray" ;
+	ex:office "LT358" ;
+	ex:teaches ex:off_OFF157 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6008 ex:email "Ashley_Simmons@UofT.com" ;
+	ex:firstName "Ashley" ;
+	ex:lastName "Simmons" ;
+	ex:office "EZ484" ;
+	ex:teaches ex:off_OFF106, ex:off_OFF134, ex:off_OFF40 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6009 ex:email "Nicole_Kelly@UofT.com" ;
+	ex:firstName "Nicole" ;
+	ex:lastName "Kelly" ;
+	ex:office "FY590" ;
+	ex:teaches ex:off_OFF152, ex:off_OFF16, ex:off_OFF8 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6010 ex:email "Kristen_Miller@UofT.com" ;
+	ex:firstName "Kristen" ;
+	ex:lastName "Miller" ;
+	ex:office "UP661" ;
+	ex:teaches ex:off_OFF118, ex:off_OFF68, ex:off_OFF96 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6011 ex:email "Zachary_Price@UofT.com" ;
+	ex:firstName "Zachary" ;
+	ex:lastName "Price" ;
+	ex:office "BR814" ;
+	ex:teaches ex:off_OFF113, ex:off_OFF52 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6012 ex:email "Justin_Bennett@UofT.com" ;
+	ex:firstName "Justin" ;
+	ex:lastName "Bennett" ;
+	ex:office "AX750" ;
+	ex:teaches ex:off_OFF139, ex:off_OFF24, ex:off_OFF33 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6013 ex:email "Jason_Peterson@UofT.com" ;
+	ex:firstName "Jason" ;
+	ex:lastName "Peterson" ;
+	ex:office "IA382" ;
+	ex:teaches ex:off_OFF18, ex:off_OFF72, ex:off_OFF77 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6014 ex:email "Matthew_White@UofT.com" ;
+	ex:firstName "Matthew" ;
+	ex:lastName "White" ;
+	ex:office "RO966" ;
+	ex:teaches ex:off_OFF5 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6015 ex:email "Stephanie_Butler@UofT.com" ;
+	ex:firstName "Stephanie" ;
+	ex:lastName "Butler" ;
+	ex:office "FN526" ;
+	ex:teaches ex:off_OFF123, ex:off_OFF30 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6016 ex:email "Aaron_Morris@UofT.com" ;
+	ex:firstName "Aaron" ;
+	ex:lastName "Morris" ;
+	ex:office "QQ287" ;
+	ex:teaches ex:off_OFF110, ex:off_OFF147 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6017 ex:email "Taylor_Murphy@UofT.com" ;
+	ex:firstName "Taylor" ;
+	ex:lastName "Murphy" ;
+	ex:office "RJ964" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6018 ex:email "Alyssa_Qian@UofT.com" ;
+	ex:firstName "Alyssa" ;
+	ex:lastName "Qian" ;
+	ex:office "BP755" ;
+	ex:teaches ex:off_OFF27, ex:off_OFF66 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6019 ex:email "Laura_Reed@UofT.com" ;
+	ex:firstName "Laura" ;
+	ex:lastName "Reed" ;
+	ex:office "VO161" ;
+	ex:teaches ex:off_OFF159, ex:off_OFF64 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6020 ex:email "Anthony_Wu@UofT.com" ;
+	ex:firstName "Anthony" ;
+	ex:lastName "Wu" ;
+	ex:office "JM339" ;
+	ex:teaches ex:off_OFF29, ex:off_OFF35, ex:off_OFF69 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6021 ex:email "Cassandra_Butler@UofT.com" ;
+	ex:firstName "Cassandra" ;
+	ex:lastName "Butler" ;
+	ex:office "JS547" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6022 ex:email "Kevin_Edwards@UofT.com" ;
+	ex:firstName "Kevin" ;
+	ex:lastName "Edwards" ;
+	ex:office "RL397" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6023 ex:email "Patrick_Ward@UofT.com" ;
+	ex:firstName "Patrick" ;
+	ex:lastName "Ward" ;
+	ex:office "GX390" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6024 ex:email "Maria_Wilson@UofT.com" ;
+	ex:firstName "Maria" ;
+	ex:lastName "Wilson" ;
+	ex:office "LJ649" ;
+	ex:teaches ex:off_OFF120, ex:off_OFF23, ex:off_OFF38 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6025 ex:email "Luis_Perry@UofT.com" ;
+	ex:firstName "Luis" ;
+	ex:lastName "Perry" ;
+	ex:office "DB891" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6026 ex:email "Laura_Li@UofT.com" ;
+	ex:firstName "Laura" ;
+	ex:lastName "Li" ;
+	ex:office "FW982" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6027 ex:email "Stephanie_Ward@UofT.com" ;
+	ex:firstName "Stephanie" ;
+	ex:lastName "Ward" ;
+	ex:office "PF350" ;
+	ex:teaches ex:off_OFF34 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6028 ex:email "Erica_Torres@UofT.com" ;
+	ex:firstName "Erica" ;
+	ex:lastName "Torres" ;
+	ex:office "NL485" ;
+	ex:teaches ex:off_OFF105 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6029 ex:email "Sarah_Zhou@UofT.com" ;
+	ex:firstName "Sarah" ;
+	ex:lastName "Zhou" ;
+	ex:office "HU112" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6030 ex:email "Jonathan_Robinson@UofT.com" ;
+	ex:firstName "Jonathan" ;
+	ex:lastName "Robinson" ;
+	ex:office "MZ916" ;
+	ex:teaches ex:off_OFF126, ex:off_OFF45 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6031 ex:email "Steven_White@UofT.com" ;
+	ex:firstName "Steven" ;
+	ex:lastName "White" ;
+	ex:office "GH827" ;
+	ex:teaches ex:off_OFF142, ex:off_OFF149, ex:off_OFF58 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6032 ex:email "Kelsey_Lewis@UofT.com" ;
+	ex:firstName "Kelsey" ;
+	ex:lastName "Lewis" ;
+	ex:office "YG751" ;
+	ex:teaches ex:off_OFF121, ex:off_OFF156 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6033 ex:email "Thomas_Jenkins@UofT.com" ;
+	ex:firstName "Thomas" ;
+	ex:lastName "Jenkins" ;
+	ex:office "EC446" ;
+	ex:teaches ex:off_OFF48, ex:off_OFF70 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6034 ex:email "Amber_Long@UofT.com" ;
+	ex:firstName "Amber" ;
+	ex:lastName "Long" ;
+	ex:office "UA480" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6035 ex:email "Daniel_Carter@UofT.com" ;
+	ex:firstName "Daniel" ;
+	ex:lastName "Carter" ;
+	ex:office "MF559" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6036 ex:email "Michelle_Butler@UofT.com" ;
+	ex:firstName "Michelle" ;
+	ex:lastName "Butler" ;
+	ex:office "JM642" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6037 ex:email "Patrick_Flores@UofT.com" ;
+	ex:firstName "Patrick" ;
+	ex:lastName "Flores" ;
+	ex:office "BL201" ;
+	ex:teaches ex:off_OFF32, ex:off_OFF41, ex:off_OFF99 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6038 ex:email "Alyssa_King@UofT.com" ;
+	ex:firstName "Alyssa" ;
+	ex:lastName "King" ;
+	ex:office "UJ721" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6039 ex:email "Benjamin_Morris@UofT.com" ;
+	ex:firstName "Benjamin" ;
+	ex:lastName "Morris" ;
+	ex:office "DZ342" ;
+	ex:teaches ex:off_OFF43 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6040 ex:email "John_Taylor@UofT.com" ;
+	ex:firstName "John" ;
+	ex:lastName "Taylor" ;
+	ex:office "GP378" ;
+	ex:teaches ex:off_OFF14 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6041 ex:email "Christina_Powell@UofT.com" ;
+	ex:firstName "Christina" ;
+	ex:lastName "Powell" ;
+	ex:office "GN669" ;
+	ex:teaches ex:off_OFF111 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6042 ex:email "Amber_Thompson@UofT.com" ;
+	ex:firstName "Amber" ;
+	ex:lastName "Thompson" ;
+	ex:office "GG510" ;
+	ex:teaches ex:off_OFF116, ex:off_OFF74 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6043 ex:email "Kelsey_Hughes@UofT.com" ;
+	ex:firstName "Kelsey" ;
+	ex:lastName "Hughes" ;
+	ex:office "QJ577" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6044 ex:email "Erica_Jones@UofT.com" ;
+	ex:firstName "Erica" ;
+	ex:lastName "Jones" ;
+	ex:office "WK797" ;
+	ex:teaches ex:off_OFF22 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6045 ex:email "Amber_Perry@UofT.com" ;
+	ex:firstName "Amber" ;
+	ex:lastName "Perry" ;
+	ex:office "OR630" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6046 ex:email "Alexandra_Ward@UofT.com" ;
+	ex:firstName "Alexandra" ;
+	ex:lastName "Ward" ;
+	ex:office "VP719" ;
+	ex:teaches ex:off_OFF127 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6047 ex:email "Anthony_Wang@UofT.com" ;
+	ex:firstName "Anthony" ;
+	ex:lastName "Wang" ;
+	ex:office "VW705" ;
+	ex:teaches ex:off_OFF125, ex:off_OFF137, ex:off_OFF7 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6048 ex:email "Steven_Wang@UofT.com" ;
+	ex:firstName "Steven" ;
+	ex:lastName "Wang" ;
+	ex:office "CW221" ;
+	ex:teaches ex:off_OFF150, ex:off_OFF51 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6049 ex:email "Mark_Powell@UofT.com" ;
+	ex:firstName "Mark" ;
+	ex:lastName "Powell" ;
+	ex:office "SY936" ;
+	ex:teaches ex:off_OFF151 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6050 ex:email "Aaron_Hughes@UofT.com" ;
+	ex:firstName "Aaron" ;
+	ex:lastName "Hughes" ;
+	ex:office "XI135" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6051 ex:email "David_Roberts@UofT.com" ;
+	ex:firstName "David" ;
+	ex:lastName "Roberts" ;
+	ex:office "QF667" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6052 ex:email "Katherine_Edwards@UofT.com" ;
+	ex:firstName "Katherine" ;
+	ex:lastName "Edwards" ;
+	ex:office "LQ231" ;
+	ex:teaches ex:off_OFF115, ex:off_OFF129, ex:off_OFF136, ex:off_OFF15, ex:off_OFF37 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6053 ex:email "Timothy_Watson@UofT.com" ;
+	ex:firstName "Timothy" ;
+	ex:lastName "Watson" ;
+	ex:office "GR719" ;
+	ex:teaches ex:off_OFF57 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6054 ex:email "Joseph_Gray@UofT.com" ;
+	ex:firstName "Joseph" ;
+	ex:lastName "Gray" ;
+	ex:office "YO341" ;
+	ex:teaches ex:off_OFF50 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6055 ex:email "William_Flores@UofT.com" ;
+	ex:firstName "William" ;
+	ex:lastName "Flores" ;
+	ex:office "JX360" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6056 ex:email "Cassandra_Young@UofT.com" ;
+	ex:firstName "Cassandra" ;
+	ex:lastName "Young" ;
+	ex:office "RC729" ;
+	ex:teaches ex:off_OFF21 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6057 ex:email "Jeffrey_Li@UofT.com" ;
+	ex:firstName "Jeffrey" ;
+	ex:lastName "Li" ;
+	ex:office "GH461" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6058 ex:email "Danielle_Edwards@UofT.com" ;
+	ex:firstName "Danielle" ;
+	ex:lastName "Edwards" ;
+	ex:office "LL396" ;
+	ex:teaches ex:off_OFF25, ex:off_OFF55 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6059 ex:email "Travis_Sanders@UofT.com" ;
+	ex:firstName "Travis" ;
+	ex:lastName "Sanders" ;
+	ex:office "EZ146" ;
+	ex:teaches ex:off_OFF71 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6060 ex:email "Sara_Barnes@UofT.com" ;
+	ex:firstName "Sara" ;
+	ex:lastName "Barnes" ;
+	ex:office "ZQ709" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6061 ex:email "Amanda_Simmons@UofT.com" ;
+	ex:firstName "Amanda" ;
+	ex:lastName "Simmons" ;
+	ex:office "NK673" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6062 ex:email "Alexander_King@UofT.com" ;
+	ex:firstName "Alexander" ;
+	ex:lastName "King" ;
+	ex:office "YA653" ;
+	ex:teaches ex:off_OFF114, ex:off_OFF135 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6063 ex:email "Benjamin_Anderson@UofT.com" ;
+	ex:firstName "Benjamin" ;
+	ex:lastName "Anderson" ;
+	ex:office "EZ458" ;
+	ex:teaches ex:off_OFF146, ex:off_OFF98 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6064 ex:email "Kevin_Collins@UofT.com" ;
+	ex:firstName "Kevin" ;
+	ex:lastName "Collins" ;
+	ex:office "RT292" ;
+	ex:teaches ex:off_OFF42 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6065 ex:email "Patrick_Ross@UofT.com" ;
+	ex:firstName "Patrick" ;
+	ex:lastName "Ross" ;
+	ex:office "RP692" ;
+	ex:teaches ex:off_OFF1, ex:off_OFF133, ex:off_OFF154, ex:off_OFF49, ex:off_OFF61 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6066 ex:email "Daniel_Ward@UofT.com" ;
+	ex:firstName "Daniel" ;
+	ex:lastName "Ward" ;
+	ex:office "FR930" ;
+	ex:teaches ex:off_OFF26, ex:off_OFF78 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6067 ex:email "Caitlin_Robinson@UofT.com" ;
+	ex:firstName "Caitlin" ;
+	ex:lastName "Robinson" ;
+	ex:office "PP259" ;
+	ex:teaches ex:off_OFF109, ex:off_OFF31, ex:off_OFF56 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6068 ex:email "Ashley_Brooks@UofT.com" ;
+	ex:firstName "Ashley" ;
+	ex:lastName "Brooks" ;
+	ex:office "HI137" ;
+	ex:teaches ex:off_OFF4 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6069 ex:email "Mark_Turner@UofT.com" ;
+	ex:firstName "Mark" ;
+	ex:lastName "Turner" ;
+	ex:office "ZY862" ;
+	ex:teaches ex:off_OFF108, ex:off_OFF2 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6070 ex:email "Richard_Flores@UofT.com" ;
+	ex:firstName "Richard" ;
+	ex:lastName "Flores" ;
+	ex:office "WU215" ;
+	ex:teaches ex:off_OFF102, ex:off_OFF143 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6071 ex:email "Jessica_Phillips@UofT.com" ;
+	ex:firstName "Jessica" ;
+	ex:lastName "Phillips" ;
+	ex:office "BD874" ;
+	ex:teaches ex:off_OFF144 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6072 ex:email "Emily_Hughes@UofT.com" ;
+	ex:firstName "Emily" ;
+	ex:lastName "Hughes" ;
+	ex:office "BR977" ;
+	ex:teaches ex:off_OFF104 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6073 ex:email "Kevin_Turner@UofT.com" ;
+	ex:firstName "Kevin" ;
+	ex:lastName "Turner" ;
+	ex:office "ED187" ;
+	ex:teaches ex:off_OFF17, ex:off_OFF28, ex:off_OFF54, ex:off_OFF62, ex:off_OFF75 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6074 ex:email "Chelsea_Cox@UofT.com" ;
+	ex:firstName "Chelsea" ;
+	ex:lastName "Cox" ;
+	ex:office "NQ242" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6075 ex:email "Thomas_Brooks@UofT.com" ;
+	ex:firstName "Thomas" ;
+	ex:lastName "Brooks" ;
+	ex:office "XY102" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6076 ex:email "Charles_Moore@UofT.com" ;
+	ex:firstName "Charles" ;
+	ex:lastName "Moore" ;
+	ex:office "XC788" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6077 ex:email "Chelsea_Williams@UofT.com" ;
+	ex:firstName "Chelsea" ;
+	ex:lastName "Williams" ;
+	ex:office "DP154" ;
+	ex:teaches ex:off_OFF19, ex:off_OFF36, ex:off_OFF88 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6078 ex:email "Brandon_Stewart@UofT.com" ;
+	ex:firstName "Brandon" ;
+	ex:lastName "Stewart" ;
+	ex:office "ES825" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6079 ex:email "Rebecca_Cooper@UofT.com" ;
+	ex:firstName "Rebecca" ;
+	ex:lastName "Cooper" ;
+	ex:office "ME689" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6080 ex:email "Elizabeth_Reed@UofT.com" ;
+	ex:firstName "Elizabeth" ;
+	ex:lastName "Reed" ;
+	ex:office "OL559" ;
+	ex:teaches ex:off_OFF138 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6081 ex:email "Jennifer_Miller@UofT.com" ;
+	ex:firstName "Jennifer" ;
+	ex:lastName "Miller" ;
+	ex:office "BL802" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6082 ex:email "Jeremy_Perry@UofT.com" ;
+	ex:firstName "Jeremy" ;
+	ex:lastName "Perry" ;
+	ex:office "RM252" ;
+	ex:teaches ex:off_OFF13 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6083 ex:email "Maria_Lewis@UofT.com" ;
+	ex:firstName "Maria" ;
+	ex:lastName "Lewis" ;
+	ex:office "ZZ627" ;
+	ex:teaches ex:off_OFF107 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6084 ex:email "Christina_Hughes@UofT.com" ;
+	ex:firstName "Christina" ;
+	ex:lastName "Hughes" ;
+	ex:office "XM577" ;
+	ex:teaches ex:off_OFF140 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6085 ex:email "Melissa_Thomas@UofT.com" ;
+	ex:firstName "Melissa" ;
+	ex:lastName "Thomas" ;
+	ex:office "MO987" ;
+	ex:teaches ex:off_OFF63, ex:off_OFF65, ex:off_OFF95 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6086 ex:email "Aaron_Torres@UofT.com" ;
+	ex:firstName "Aaron" ;
+	ex:lastName "Torres" ;
+	ex:office "TV948" ;
+	ex:teaches ex:off_OFF128, ex:off_OFF153, ex:off_OFF47, ex:off_OFF60 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6087 ex:email "Adam_Watson@UofT.com" ;
+	ex:firstName "Adam" ;
+	ex:lastName "Watson" ;
+	ex:office "PL759" ;
+	ex:teaches ex:off_OFF148 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6088 ex:email "Samuel_Johnson@UofT.com" ;
+	ex:firstName "Samuel" ;
+	ex:lastName "Johnson" ;
+	ex:office "SV209" ;
+	ex:teaches ex:off_OFF12, ex:off_OFF90 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6089 ex:email "Victoria_Young@UofT.com" ;
+	ex:firstName "Victoria" ;
+	ex:lastName "Young" ;
+	ex:office "CV120" ;
+	ex:teaches ex:off_OFF101, ex:off_OFF53 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6090 ex:email "Brian_Bennett@UofT.com" ;
+	ex:firstName "Brian" ;
+	ex:lastName "Bennett" ;
+	ex:office "MQ659" ;
+	ex:teaches ex:off_OFF0, ex:off_OFF131, ex:off_OFF73 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6091 ex:email "Rebecca_Lewis@UofT.com" ;
+	ex:firstName "Rebecca" ;
+	ex:lastName "Lewis" ;
+	ex:office "YS504" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6092 ex:email "Joshua_Adams@UofT.com" ;
+	ex:firstName "Joshua" ;
+	ex:lastName "Adams" ;
+	ex:office "NL934" ;
+	ex:teaches ex:off_OFF46 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6093 ex:email "Jessica_Miller@UofT.com" ;
+	ex:firstName "Jessica" ;
+	ex:lastName "Miller" ;
+	ex:office "AD281" ;
+	ex:teaches ex:off_OFF130, ex:off_OFF59 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6094 ex:email "Richard_Sanchez@UofT.com" ;
+	ex:firstName "Richard" ;
+	ex:lastName "Sanchez" ;
+	ex:office "DV734" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6095 ex:email "Kristen_Hall@UofT.com" ;
+	ex:firstName "Kristen" ;
+	ex:lastName "Hall" ;
+	ex:office "JD801" ;
+	ex:teaches ex:off_OFF117, ex:off_OFF89 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6096 ex:email "Taylor_Harris@UofT.com" ;
+	ex:firstName "Taylor" ;
+	ex:lastName "Harris" ;
+	ex:office "ZO731" ;
+	ex:teaches ex:off_OFF3, ex:off_OFF93 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6097 ex:email "Taylor_Adams@UofT.com" ;
+	ex:firstName "Taylor" ;
+	ex:lastName "Adams" ;
+	ex:office "XJ207" ;
+	ex:teaches ex:off_OFF20, ex:off_OFF67 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6098 ex:email "Zachary_Wang@UofT.com" ;
+	ex:firstName "Zachary" ;
+	ex:lastName "Wang" ;
+	ex:office "PI396" ;
+	ex:teaches ex:off_OFF94 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6099 ex:email "Kayla_Ross@UofT.com" ;
+	ex:firstName "Kayla" ;
+	ex:lastName "Ross" ;
+	ex:office "MH249" ;
+	ex:teaches ex:off_OFF10, ex:off_OFF112, ex:off_OFF44 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6100 ex:email "Jeff_Smith@UofT.com" ;
+	ex:firstName "Jeff Jeff" ;
+	ex:lastName "Smith" ;
+	ex:office "AB122" ;
+	ex:teaches ex:off_OFF122, ex:off_OFF9 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6101 ex:email "Carol_Moher@UofT.com" ;
+	ex:firstName "Carol" ;
+	ex:lastName "Moher" ;
+	ex:office "CV100" ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6102 ex:email "william.hernandez@email.com" ;
+	ex:firstName "William" ;
+	ex:lastName "Hernandez" ;
+	ex:office "CES416" ;
+	ex:teaches ex:off_OFF85 ;
+	ex:worksAt ex:uni_UT02 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6103 ex:email "linda.miller@email.com" ;
+	ex:firstName "Linda" ;
+	ex:lastName "Miller" ;
+	ex:office "OZL380" ;
+	ex:teaches ex:off_OFF82, ex:off_OFF84 ;
+	ex:worksAt ex:uni_UO01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6104 ex:email "patricia.davis@email.com" ;
+	ex:firstName "Patricia" ;
+	ex:lastName "Davis" ;
+	ex:office "UCR350" ;
+	ex:teaches ex:off_OFF83 ;
+	ex:worksAt ex:uni_UO01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6105 ex:email "mohammed.miller@email.com" ;
+	ex:firstName "Mohammed" ;
+	ex:lastName "Miller" ;
+	ex:office "BCC369" ;
+	ex:teaches ex:off_OFF81 ;
+	ex:worksAt ex:uni_UW01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6106 ex:email "elizabeth.williams@email.com" ;
+	ex:firstName "Elizabeth" ;
+	ex:lastName "Williams" ;
+	ex:office "WFW448" ;
+	ex:teaches ex:off_OFF132 ;
+	ex:worksAt ex:uni_UO01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6107 ex:email "rajesh.miller@email.com" ;
+	ex:firstName "Rajesh" ;
+	ex:lastName "Miller" ;
+	ex:office "MER343" ;
+	ex:worksAt ex:uni_UO01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6108 ex:email "rajesh.johnson@email.com" ;
+	ex:firstName "Rajesh" ;
+	ex:lastName "Johnson" ;
+	ex:office "FVW243" ;
+	ex:teaches ex:off_OFF141, ex:off_OFF86 ;
+	ex:worksAt ex:uni_UT02 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6109 ex:email "elizabeth.brown@email.com" ;
+	ex:firstName "Elizabeth" ;
+	ex:lastName "Brown" ;
+	ex:office "WZS411" ;
+	ex:worksAt ex:uni_UT02 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6110 ex:email "patricia.martinez@email.com" ;
+	ex:firstName "Patricia" ;
+	ex:lastName "Martinez" ;
+	ex:office "JKE273" ;
+	ex:worksAt ex:uni_UT02 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6111 ex:email "mohammed.brown@email.com" ;
+	ex:firstName "Mohammed" ;
+	ex:lastName "Brown" ;
+	ex:office "EXQ418" ;
+	ex:worksAt ex:uni_UW01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6112 ex:email "linda.johnson@email.com" ;
+	ex:firstName "Linda" ;
+	ex:lastName "Johnson" ;
+	ex:office "ZGH360" ;
+	ex:worksAt ex:uni_UO01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6113 ex:email "rajesh.garcia@email.com" ;
+	ex:firstName "Rajesh" ;
+	ex:lastName "Garcia" ;
+	ex:office "UPM317" ;
+	ex:teaches ex:off_OFF103, ex:off_OFF161 ;
+	ex:worksAt ex:uni_UT02 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6114 ex:email "william.davis@email.com" ;
+	ex:firstName "William" ;
+	ex:lastName "Davis" ;
+	ex:office "FLL414" ;
+	ex:worksAt ex:uni_UW01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6115 ex:email "rajesh.davis@email.com" ;
+	ex:firstName "Rajesh" ;
+	ex:lastName "Davis" ;
+	ex:office "KOX346" ;
+	ex:worksAt ex:uni_UO01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6116 ex:email "william.miller@email.com" ;
+	ex:firstName "William" ;
+	ex:lastName "Miller" ;
+	ex:office "LIW172" ;
+	ex:worksAt ex:uni_UO01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6117 ex:email "rajesh.johnson@email.com" ;
+	ex:firstName "Rajesh" ;
+	ex:lastName "Johnson" ;
+	ex:office "MXB497" ;
+	ex:teaches ex:off_OFF92 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6118 ex:email "john.brown@email.com" ;
+	ex:firstName "John" ;
+	ex:lastName "Brown" ;
+	ex:office "GQZ425" ;
+	ex:teaches ex:off_OFF155 ;
+	ex:worksAt ex:uni_UT01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6119 ex:email "john.brown@email.com" ;
+	ex:firstName "John" ;
+	ex:lastName "Brown" ;
+	ex:office "KYS193" ;
+	ex:teaches ex:off_OFF145, ex:off_OFF79, ex:off_OFF80 ;
+	ex:worksAt ex:uni_UW01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6120 ex:email "jennifer.martinez@email.com" ;
+	ex:firstName "Jennifer" ;
+	ex:lastName "Martinez" ;
+	ex:office "IYF146" ;
+	ex:teaches ex:off_OFF87 ;
+	ex:worksAt ex:uni_UT02 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:prof_6121 ex:email "rajesh.miller@email.com" ;
+	ex:firstName "Rajesh" ;
+	ex:lastName "Miller" ;
+	ex:office "DZG355" ;
+	ex:teaches ex:off_OFF100, ex:off_OFF158 ;
+	ex:worksAt ex:uni_UW01 ;
+	rdf:type ex:Person, ex:Professor .
+
+ex:stud_9000 ex:email "Lauren_Kelly@fake.com" ;
+	ex:firstName "Lauren" ;
+	ex:hasEnrollment ex:enr_9000_OFF1, ex:enr_9000_OFF48, ex:enr_9000_OFF67, ex:enr_9000_OFF74, ex:enr_9000_OFF79 ;
+	ex:lastName "Kelly" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9001 ex:email "Mark_Ward@fake.com" ;
+	ex:firstName "Mark" ;
+	ex:hasEnrollment ex:enr_9001_OFF116, ex:enr_9001_OFF148, ex:enr_9001_OFF151, ex:enr_9001_OFF37, ex:enr_9001_OFF60 ;
+	ex:lastName "Ward" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9002 ex:email "Rebecca_Ward@fake.com" ;
+	ex:firstName "Rebecca" ;
+	ex:hasEnrollment ex:enr_9002_OFF106, ex:enr_9002_OFF135, ex:enr_9002_OFF31, ex:enr_9002_OFF32, ex:enr_9002_OFF41, ex:enr_9002_OFF44 ;
+	ex:lastName "Ward" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9003 ex:email "Patrick_Wang@fake.com" ;
+	ex:firstName "Patrick" ;
+	ex:hasEnrollment ex:enr_9003_OFF152, ex:enr_9003_OFF27, ex:enr_9003_OFF34, ex:enr_9003_OFF35, ex:enr_9003_OFF4, ex:enr_9003_OFF70, ex:enr_9003_OFF8, ex:enr_9003_OFF97 ;
+	ex:lastName "Wang" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9004 ex:email "Amanda_Roberts@fake.com" ;
+	ex:firstName "Amanda" ;
+	ex:hasEnrollment ex:enr_9004_OFF102, ex:enr_9004_OFF144, ex:enr_9004_OFF40, ex:enr_9004_OFF48, ex:enr_9004_OFF57, ex:enr_9004_OFF58, ex:enr_9004_OFF77 ;
+	ex:lastName "Roberts" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9005 ex:email "Cassandra_Lewis@fake.com" ;
+	ex:firstName "Cassandra" ;
+	ex:hasEnrollment ex:enr_9005_OFF110, ex:enr_9005_OFF111, ex:enr_9005_OFF119, ex:enr_9005_OFF14, ex:enr_9005_OFF15, ex:enr_9005_OFF27, ex:enr_9005_OFF31, ex:enr_9005_OFF34, ex:enr_9005_OFF44, ex:enr_9005_OFF8 ;
+	ex:lastName "Lewis" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9006 ex:email "Allison_Phillips@fake.com" ;
+	ex:firstName "Allison" ;
+	ex:hasEnrollment ex:enr_9006_OFF101, ex:enr_9006_OFF107, ex:enr_9006_OFF18, ex:enr_9006_OFF46, ex:enr_9006_OFF60 ;
+	ex:lastName "Phillips" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9007 ex:email "Tyler_Harris@fake.com" ;
+	ex:firstName "Tyler" ;
+	ex:hasEnrollment ex:enr_9007_OFF125, ex:enr_9007_OFF129, ex:enr_9007_OFF134, ex:enr_9007_OFF140, ex:enr_9007_OFF146, ex:enr_9007_OFF149, ex:enr_9007_OFF36, ex:enr_9007_OFF41, ex:enr_9007_OFF90, ex:enr_9007_OFF91 ;
+	ex:lastName "Harris" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9008 ex:email "Jose_Jackson@fake.com" ;
+	ex:firstName "Jose" ;
+	ex:hasEnrollment ex:enr_9008_OFF103, ex:enr_9008_OFF104, ex:enr_9008_OFF106, ex:enr_9008_OFF125, ex:enr_9008_OFF149, ex:enr_9008_OFF157, ex:enr_9008_OFF59, ex:enr_9008_OFF78, ex:enr_9008_OFF83, ex:enr_9008_OFF84 ;
+	ex:lastName "Jackson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9009 ex:email "Jason_Martinez@fake.com" ;
+	ex:firstName "Jason" ;
+	ex:hasEnrollment ex:enr_9009_OFF0, ex:enr_9009_OFF142, ex:enr_9009_OFF144, ex:enr_9009_OFF146, ex:enr_9009_OFF149, ex:enr_9009_OFF157, ex:enr_9009_OFF159, ex:enr_9009_OFF53, ex:enr_9009_OFF60 ;
+	ex:lastName "Martinez" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9010 ex:email "Zachary_Bailey@fake.com" ;
+	ex:firstName "Zachary" ;
+	ex:hasEnrollment ex:enr_9010_OFF103, ex:enr_9010_OFF104, ex:enr_9010_OFF134, ex:enr_9010_OFF54, ex:enr_9010_OFF65, ex:enr_9010_OFF68, ex:enr_9010_OFF83 ;
+	ex:lastName "Bailey" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9011 ex:email "Erica_Qian@fake.com" ;
+	ex:firstName "Erica" ;
+	ex:hasEnrollment ex:enr_9011_OFF17, ex:enr_9011_OFF25, ex:enr_9011_OFF51, ex:enr_9011_OFF52, ex:enr_9011_OFF71 ;
+	ex:lastName "Qian" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9012 ex:email "Sarah_King@fake.com" ;
+	ex:firstName "Sarah" ;
+	ex:hasEnrollment ex:enr_9012_OFF138, ex:enr_9012_OFF14, ex:enr_9012_OFF31, ex:enr_9012_OFF41, ex:enr_9012_OFF44, ex:enr_9012_OFF83, ex:enr_9012_OFF89, ex:enr_9012_OFF99 ;
+	ex:lastName "King" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9013 ex:email "Jacob_Rodriguez@fake.com" ;
+	ex:firstName "Jacob" ;
+	ex:hasEnrollment ex:enr_9013_OFF10, ex:enr_9013_OFF142, ex:enr_9013_OFF15, ex:enr_9013_OFF155, ex:enr_9013_OFF28, ex:enr_9013_OFF29, ex:enr_9013_OFF55, ex:enr_9013_OFF66, ex:enr_9013_OFF73, ex:enr_9013_OFF93 ;
+	ex:lastName "Rodriguez" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9014 ex:email "Alexander_Coleman@fake.com" ;
+	ex:firstName "Alexander" ;
+	ex:hasEnrollment ex:enr_9014_OFF114, ex:enr_9014_OFF130, ex:enr_9014_OFF52, ex:enr_9014_OFF6, ex:enr_9014_OFF93 ;
+	ex:lastName "Coleman" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9015 ex:email "Nicole_Brown@fake.com" ;
+	ex:firstName "Nicole" ;
+	ex:hasEnrollment ex:enr_9015_OFF107, ex:enr_9015_OFF12, ex:enr_9015_OFF120, ex:enr_9015_OFF131, ex:enr_9015_OFF132, ex:enr_9015_OFF14, ex:enr_9015_OFF25, ex:enr_9015_OFF37, ex:enr_9015_OFF90 ;
+	ex:lastName "Brown" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9016 ex:email "Rebecca_Allen@fake.com" ;
+	ex:firstName "Rebecca" ;
+	ex:hasEnrollment ex:enr_9016_OFF130, ex:enr_9016_OFF18, ex:enr_9016_OFF39, ex:enr_9016_OFF40, ex:enr_9016_OFF49, ex:enr_9016_OFF56, ex:enr_9016_OFF8 ;
+	ex:lastName "Allen" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9017 ex:email "Mark_Jackson@fake.com" ;
+	ex:firstName "Mark" ;
+	ex:hasEnrollment ex:enr_9017_OFF100, ex:enr_9017_OFF103, ex:enr_9017_OFF156, ex:enr_9017_OFF47, ex:enr_9017_OFF9 ;
+	ex:lastName "Jackson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9018 ex:email "Tiffany_Turner@fake.com" ;
+	ex:firstName "Tiffany" ;
+	ex:hasEnrollment ex:enr_9018_OFF118, ex:enr_9018_OFF150, ex:enr_9018_OFF158, ex:enr_9018_OFF21, ex:enr_9018_OFF36, ex:enr_9018_OFF49, ex:enr_9018_OFF63 ;
+	ex:lastName "Turner" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9019 ex:email "Sean_Sanders@fake.com" ;
+	ex:firstName "Sean" ;
+	ex:hasEnrollment ex:enr_9019_OFF10, ex:enr_9019_OFF120, ex:enr_9019_OFF139, ex:enr_9019_OFF155, ex:enr_9019_OFF17, ex:enr_9019_OFF42, ex:enr_9019_OFF63, ex:enr_9019_OFF66, ex:enr_9019_OFF83 ;
+	ex:lastName "Sanders" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9020 ex:email "Nicole_Moore@fake.com" ;
+	ex:firstName "Nicole" ;
+	ex:hasEnrollment ex:enr_9020_OFF102, ex:enr_9020_OFF126, ex:enr_9020_OFF135, ex:enr_9020_OFF137, ex:enr_9020_OFF37, ex:enr_9020_OFF53, ex:enr_9020_OFF9 ;
+	ex:lastName "Moore" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9021 ex:email "Caitlin_Phillips@fake.com" ;
+	ex:firstName "Caitlin" ;
+	ex:hasEnrollment ex:enr_9021_OFF105, ex:enr_9021_OFF122, ex:enr_9021_OFF157, ex:enr_9021_OFF40, ex:enr_9021_OFF49, ex:enr_9021_OFF69, ex:enr_9021_OFF97 ;
+	ex:lastName "Phillips" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9022 ex:email "Jacob_Clark@fake.com" ;
+	ex:firstName "Jacob" ;
+	ex:hasEnrollment ex:enr_9022_OFF10, ex:enr_9022_OFF110, ex:enr_9022_OFF13, ex:enr_9022_OFF136, ex:enr_9022_OFF142, ex:enr_9022_OFF145, ex:enr_9022_OFF26, ex:enr_9022_OFF50, ex:enr_9022_OFF65 ;
+	ex:lastName "Clark" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9023 ex:email "Brittney_Morris@fake.com" ;
+	ex:firstName "Brittney" ;
+	ex:hasEnrollment ex:enr_9023_OFF109, ex:enr_9023_OFF122, ex:enr_9023_OFF142, ex:enr_9023_OFF151, ex:enr_9023_OFF66, ex:enr_9023_OFF84, ex:enr_9023_OFF87, ex:enr_9023_OFF9 ;
+	ex:lastName "Morris" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9024 ex:email "Daniel_Johnson@fake.com" ;
+	ex:firstName "Daniel" ;
+	ex:hasEnrollment ex:enr_9024_OFF122, ex:enr_9024_OFF14, ex:enr_9024_OFF42, ex:enr_9024_OFF44, ex:enr_9024_OFF50, ex:enr_9024_OFF82 ;
+	ex:lastName "Johnson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9025 ex:email "Juan_Allen@fake.com" ;
+	ex:firstName "Juan" ;
+	ex:hasEnrollment ex:enr_9025_OFF106, ex:enr_9025_OFF139, ex:enr_9025_OFF142, ex:enr_9025_OFF15, ex:enr_9025_OFF30, ex:enr_9025_OFF41, ex:enr_9025_OFF46, ex:enr_9025_OFF5 ;
+	ex:lastName "Allen" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9026 ex:email "Brittany_Washington@fake.com" ;
+	ex:firstName "Brittany" ;
+	ex:hasEnrollment ex:enr_9026_OFF136, ex:enr_9026_OFF138, ex:enr_9026_OFF143, ex:enr_9026_OFF56, ex:enr_9026_OFF66, ex:enr_9026_OFF86, ex:enr_9026_OFF88, ex:enr_9026_OFF97 ;
+	ex:lastName "Washington" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9027 ex:email "Amber_Zheng@fake.com" ;
+	ex:firstName "Amber" ;
+	ex:hasEnrollment ex:enr_9027_OFF124, ex:enr_9027_OFF135, ex:enr_9027_OFF29, ex:enr_9027_OFF52, ex:enr_9027_OFF67, ex:enr_9027_OFF69, ex:enr_9027_OFF86 ;
+	ex:lastName "Zheng" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9028 ex:email "Allison_Allen@fake.com" ;
+	ex:firstName "Allison" ;
+	ex:hasEnrollment ex:enr_9028_OFF129, ex:enr_9028_OFF137, ex:enr_9028_OFF65, ex:enr_9028_OFF78, ex:enr_9028_OFF90, ex:enr_9028_OFF93 ;
+	ex:lastName "Allen" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9029 ex:email "Stephanie_Sanchez@fake.com" ;
+	ex:firstName "Stephanie" ;
+	ex:hasEnrollment ex:enr_9029_OFF0, ex:enr_9029_OFF136, ex:enr_9029_OFF149, ex:enr_9029_OFF158, ex:enr_9029_OFF18, ex:enr_9029_OFF38, ex:enr_9029_OFF77, ex:enr_9029_OFF88, ex:enr_9029_OFF90, ex:enr_9029_OFF94 ;
+	ex:lastName "Sanchez" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9030 ex:email "Rebecca_Evans@fake.com" ;
+	ex:firstName "Rebecca" ;
+	ex:hasEnrollment ex:enr_9030_OFF138, ex:enr_9030_OFF154, ex:enr_9030_OFF160, ex:enr_9030_OFF28, ex:enr_9030_OFF58 ;
+	ex:lastName "Evans" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9031 ex:email "Courtney_Cook@fake.com" ;
+	ex:firstName "Courtney" ;
+	ex:hasEnrollment ex:enr_9031_OFF103, ex:enr_9031_OFF159, ex:enr_9031_OFF34, ex:enr_9031_OFF71, ex:enr_9031_OFF99 ;
+	ex:lastName "Cook" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9032 ex:email "Rachel_Sanchez@fake.com" ;
+	ex:firstName "Rachel" ;
+	ex:hasEnrollment ex:enr_9032_OFF105, ex:enr_9032_OFF107, ex:enr_9032_OFF140, ex:enr_9032_OFF151, ex:enr_9032_OFF160, ex:enr_9032_OFF46 ;
+	ex:lastName "Sanchez" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9033 ex:email "Chelsea_Rodriguez@fake.com" ;
+	ex:firstName "Chelsea" ;
+	ex:hasEnrollment ex:enr_9033_OFF157, ex:enr_9033_OFF158, ex:enr_9033_OFF45, ex:enr_9033_OFF6, ex:enr_9033_OFF66, ex:enr_9033_OFF83 ;
+	ex:lastName "Rodriguez" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9034 ex:email "David_Young@fake.com" ;
+	ex:firstName "David" ;
+	ex:hasEnrollment ex:enr_9034_OFF105, ex:enr_9034_OFF138, ex:enr_9034_OFF158, ex:enr_9034_OFF160, ex:enr_9034_OFF42, ex:enr_9034_OFF57, ex:enr_9034_OFF67, ex:enr_9034_OFF87, ex:enr_9034_OFF97 ;
+	ex:lastName "Young" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9035 ex:email "Rebecca_Evans@fake.com" ;
+	ex:firstName "Rebecca" ;
+	ex:hasEnrollment ex:enr_9035_OFF100, ex:enr_9035_OFF104, ex:enr_9035_OFF123, ex:enr_9035_OFF140, ex:enr_9035_OFF47, ex:enr_9035_OFF60, ex:enr_9035_OFF92 ;
+	ex:lastName "Evans" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9036 ex:email "Erin_Allen@fake.com" ;
+	ex:firstName "Erin" ;
+	ex:hasEnrollment ex:enr_9036_OFF113, ex:enr_9036_OFF121, ex:enr_9036_OFF35, ex:enr_9036_OFF44, ex:enr_9036_OFF45 ;
+	ex:lastName "Allen" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9037 ex:email "Andrea_Edwards@fake.com" ;
+	ex:firstName "Andrea" ;
+	ex:hasEnrollment ex:enr_9037_OFF151, ex:enr_9037_OFF152, ex:enr_9037_OFF155, ex:enr_9037_OFF26, ex:enr_9037_OFF38, ex:enr_9037_OFF55, ex:enr_9037_OFF68, ex:enr_9037_OFF91 ;
+	ex:lastName "Edwards" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9038 ex:email "Cassandra_Powell@fake.com" ;
+	ex:firstName "Cassandra" ;
+	ex:hasEnrollment ex:enr_9038_OFF102, ex:enr_9038_OFF129, ex:enr_9038_OFF37, ex:enr_9038_OFF55, ex:enr_9038_OFF95 ;
+	ex:lastName "Powell" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9039 ex:email "Taylor_Garcia@fake.com" ;
+	ex:firstName "Taylor" ;
+	ex:hasEnrollment ex:enr_9039_OFF111, ex:enr_9039_OFF150, ex:enr_9039_OFF36, ex:enr_9039_OFF4, ex:enr_9039_OFF46, ex:enr_9039_OFF51, ex:enr_9039_OFF52, ex:enr_9039_OFF53, ex:enr_9039_OFF63 ;
+	ex:lastName "Garcia" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9040 ex:email "Samuel_Anderson@fake.com" ;
+	ex:firstName "Samuel" ;
+	ex:hasEnrollment ex:enr_9040_OFF109, ex:enr_9040_OFF115, ex:enr_9040_OFF131, ex:enr_9040_OFF16, ex:enr_9040_OFF28, ex:enr_9040_OFF34, ex:enr_9040_OFF67, ex:enr_9040_OFF72, ex:enr_9040_OFF90, ex:enr_9040_OFF95 ;
+	ex:lastName "Anderson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9041 ex:email "Jonathan_Martin@fake.com" ;
+	ex:firstName "Jonathan" ;
+	ex:hasEnrollment ex:enr_9041_OFF101, ex:enr_9041_OFF153, ex:enr_9041_OFF36, ex:enr_9041_OFF38, ex:enr_9041_OFF45, ex:enr_9041_OFF46, ex:enr_9041_OFF92 ;
+	ex:lastName "Martin" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9042 ex:email "Tyler_Flores@fake.com" ;
+	ex:firstName "Tyler" ;
+	ex:hasEnrollment ex:enr_9042_OFF125, ex:enr_9042_OFF133, ex:enr_9042_OFF136, ex:enr_9042_OFF157, ex:enr_9042_OFF21, ex:enr_9042_OFF51, ex:enr_9042_OFF70, ex:enr_9042_OFF75, ex:enr_9042_OFF80, ex:enr_9042_OFF81 ;
+	ex:lastName "Flores" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9043 ex:email "William_Cox@fake.com" ;
+	ex:firstName "William" ;
+	ex:hasEnrollment ex:enr_9043_OFF144, ex:enr_9043_OFF150, ex:enr_9043_OFF27, ex:enr_9043_OFF52, ex:enr_9043_OFF87 ;
+	ex:lastName "Cox" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9044 ex:email "Amanda_Turner@fake.com" ;
+	ex:firstName "Amanda" ;
+	ex:hasEnrollment ex:enr_9044_OFF141, ex:enr_9044_OFF158, ex:enr_9044_OFF20, ex:enr_9044_OFF25, ex:enr_9044_OFF40, ex:enr_9044_OFF44, ex:enr_9044_OFF54, ex:enr_9044_OFF93 ;
+	ex:lastName "Turner" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9045 ex:email "Allison_Perez@fake.com" ;
+	ex:firstName "Allison" ;
+	ex:hasEnrollment ex:enr_9045_OFF127, ex:enr_9045_OFF142, ex:enr_9045_OFF144, ex:enr_9045_OFF29, ex:enr_9045_OFF68, ex:enr_9045_OFF8 ;
+	ex:lastName "Perez" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9046 ex:email "Travis_Thompson@fake.com" ;
+	ex:firstName "Travis" ;
+	ex:hasEnrollment ex:enr_9046_OFF11, ex:enr_9046_OFF119, ex:enr_9046_OFF129, ex:enr_9046_OFF132, ex:enr_9046_OFF147, ex:enr_9046_OFF161, ex:enr_9046_OFF30, ex:enr_9046_OFF44, ex:enr_9046_OFF51 ;
+	ex:lastName "Thompson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9047 ex:email "Timothy_Allen@fake.com" ;
+	ex:firstName "Timothy" ;
+	ex:hasEnrollment ex:enr_9047_OFF103, ex:enr_9047_OFF104, ex:enr_9047_OFF137, ex:enr_9047_OFF146, ex:enr_9047_OFF159, ex:enr_9047_OFF82, ex:enr_9047_OFF96 ;
+	ex:lastName "Allen" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9048 ex:email "Alexander_Martin@fake.com" ;
+	ex:firstName "Alexander" ;
+	ex:hasEnrollment ex:enr_9048_OFF156, ex:enr_9048_OFF159, ex:enr_9048_OFF18, ex:enr_9048_OFF19, ex:enr_9048_OFF34, ex:enr_9048_OFF86, ex:enr_9048_OFF9, ex:enr_9048_OFF91 ;
+	ex:lastName "Martin" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9049 ex:email "Kimberly_Kelly@fake.com" ;
+	ex:firstName "Kimberly" ;
+	ex:hasEnrollment ex:enr_9049_OFF109, ex:enr_9049_OFF113, ex:enr_9049_OFF118, ex:enr_9049_OFF128, ex:enr_9049_OFF130, ex:enr_9049_OFF136, ex:enr_9049_OFF147, ex:enr_9049_OFF66, ex:enr_9049_OFF69, ex:enr_9049_OFF87 ;
+	ex:lastName "Kelly" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9050 ex:email "Elizabeth_Brown@fake.com" ;
+	ex:firstName "Elizabeth" ;
+	ex:hasEnrollment ex:enr_9050_OFF102, ex:enr_9050_OFF104, ex:enr_9050_OFF129, ex:enr_9050_OFF52, ex:enr_9050_OFF61, ex:enr_9050_OFF71 ;
+	ex:lastName "Brown" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9051 ex:email "Jessica_Simmons@fake.com" ;
+	ex:firstName "Jessica" ;
+	ex:hasEnrollment ex:enr_9051_OFF18, ex:enr_9051_OFF33, ex:enr_9051_OFF46, ex:enr_9051_OFF6, ex:enr_9051_OFF65, ex:enr_9051_OFF84, ex:enr_9051_OFF95 ;
+	ex:lastName "Simmons" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9052 ex:email "Emily_Nelson@fake.com" ;
+	ex:firstName "Emily" ;
+	ex:hasEnrollment ex:enr_9052_OFF135, ex:enr_9052_OFF144, ex:enr_9052_OFF148, ex:enr_9052_OFF39, ex:enr_9052_OFF85 ;
+	ex:lastName "Nelson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9053 ex:email "Richard_Phillips@fake.com" ;
+	ex:firstName "Richard" ;
+	ex:hasEnrollment ex:enr_9053_OFF0, ex:enr_9053_OFF105, ex:enr_9053_OFF142, ex:enr_9053_OFF151, ex:enr_9053_OFF152, ex:enr_9053_OFF23, ex:enr_9053_OFF25, ex:enr_9053_OFF4, ex:enr_9053_OFF52, ex:enr_9053_OFF77 ;
+	ex:lastName "Phillips" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9054 ex:email "Nicole_King@fake.com" ;
+	ex:firstName "Nicole" ;
+	ex:hasEnrollment ex:enr_9054_OFF113, ex:enr_9054_OFF116, ex:enr_9054_OFF119, ex:enr_9054_OFF142, ex:enr_9054_OFF30, ex:enr_9054_OFF54, ex:enr_9054_OFF71, ex:enr_9054_OFF78 ;
+	ex:lastName "King" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9055 ex:email "Andrea_Morgan@fake.com" ;
+	ex:firstName "Andrea" ;
+	ex:hasEnrollment ex:enr_9055_OFF104, ex:enr_9055_OFF12, ex:enr_9055_OFF123, ex:enr_9055_OFF124, ex:enr_9055_OFF134, ex:enr_9055_OFF136, ex:enr_9055_OFF14, ex:enr_9055_OFF18, ex:enr_9055_OFF48, ex:enr_9055_OFF81 ;
+	ex:lastName "Morgan" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9056 ex:email "Jeffrey_Carter@fake.com" ;
+	ex:firstName "Jeffrey" ;
+	ex:hasEnrollment ex:enr_9056_OFF11, ex:enr_9056_OFF110, ex:enr_9056_OFF119, ex:enr_9056_OFF158, ex:enr_9056_OFF16, ex:enr_9056_OFF24, ex:enr_9056_OFF26, ex:enr_9056_OFF7 ;
+	ex:lastName "Carter" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9057 ex:email "Justin_Hernandez@fake.com" ;
+	ex:firstName "Justin" ;
+	ex:hasEnrollment ex:enr_9057_OFF135, ex:enr_9057_OFF149, ex:enr_9057_OFF28, ex:enr_9057_OFF70, ex:enr_9057_OFF76, ex:enr_9057_OFF78, ex:enr_9057_OFF9, ex:enr_9057_OFF92, ex:enr_9057_OFF96 ;
+	ex:lastName "Hernandez" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9058 ex:email "Allison_Flores@fake.com" ;
+	ex:firstName "Allison" ;
+	ex:hasEnrollment ex:enr_9058_OFF109, ex:enr_9058_OFF11, ex:enr_9058_OFF117, ex:enr_9058_OFF41, ex:enr_9058_OFF44, ex:enr_9058_OFF49, ex:enr_9058_OFF54, ex:enr_9058_OFF81, ex:enr_9058_OFF91, ex:enr_9058_OFF96 ;
+	ex:lastName "Flores" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9059 ex:email "Jeffrey_Wu@fake.com" ;
+	ex:firstName "Jeffrey" ;
+	ex:hasEnrollment ex:enr_9059_OFF105, ex:enr_9059_OFF111, ex:enr_9059_OFF118, ex:enr_9059_OFF129, ex:enr_9059_OFF130, ex:enr_9059_OFF149, ex:enr_9059_OFF20, ex:enr_9059_OFF40, ex:enr_9059_OFF7, ex:enr_9059_OFF82 ;
+	ex:lastName "Wu" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9060 ex:email "Kelsey_Smith@fake.com" ;
+	ex:firstName "Kelsey" ;
+	ex:hasEnrollment ex:enr_9060_OFF120, ex:enr_9060_OFF13, ex:enr_9060_OFF133, ex:enr_9060_OFF32, ex:enr_9060_OFF33, ex:enr_9060_OFF44, ex:enr_9060_OFF47, ex:enr_9060_OFF94 ;
+	ex:lastName "Smith" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9061 ex:email "Patrick_Long@fake.com" ;
+	ex:firstName "Patrick" ;
+	ex:hasEnrollment ex:enr_9061_OFF138, ex:enr_9061_OFF159, ex:enr_9061_OFF34, ex:enr_9061_OFF8, ex:enr_9061_OFF83, ex:enr_9061_OFF88 ;
+	ex:lastName "Long" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9062 ex:email "Kevin_Nelson@fake.com" ;
+	ex:firstName "Kevin" ;
+	ex:hasEnrollment ex:enr_9062_OFF101, ex:enr_9062_OFF133, ex:enr_9062_OFF139, ex:enr_9062_OFF160, ex:enr_9062_OFF55, ex:enr_9062_OFF6, ex:enr_9062_OFF8, ex:enr_9062_OFF92, ex:enr_9062_OFF94 ;
+	ex:lastName "Nelson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9063 ex:email "Juan_Nelson@fake.com" ;
+	ex:firstName "Juan" ;
+	ex:hasEnrollment ex:enr_9063_OFF124, ex:enr_9063_OFF153, ex:enr_9063_OFF157, ex:enr_9063_OFF27, ex:enr_9063_OFF50, ex:enr_9063_OFF51, ex:enr_9063_OFF73, ex:enr_9063_OFF81, ex:enr_9063_OFF95 ;
+	ex:lastName "Nelson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9064 ex:email "Alexandra_Adams@fake.com" ;
+	ex:firstName "Alexandra" ;
+	ex:hasEnrollment ex:enr_9064_OFF150, ex:enr_9064_OFF24, ex:enr_9064_OFF5, ex:enr_9064_OFF68, ex:enr_9064_OFF78, ex:enr_9064_OFF93, ex:enr_9064_OFF97 ;
+	ex:lastName "Adams" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9065 ex:email "Chelsea_Garcia@fake.com" ;
+	ex:firstName "Chelsea" ;
+	ex:hasEnrollment ex:enr_9065_OFF11, ex:enr_9065_OFF119, ex:enr_9065_OFF144, ex:enr_9065_OFF57, ex:enr_9065_OFF82 ;
+	ex:lastName "Garcia" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9066 ex:email "Kelly_Robinson@fake.com" ;
+	ex:firstName "Kelly" ;
+	ex:hasEnrollment ex:enr_9066_OFF103, ex:enr_9066_OFF134, ex:enr_9066_OFF153, ex:enr_9066_OFF28, ex:enr_9066_OFF45, ex:enr_9066_OFF75, ex:enr_9066_OFF83, ex:enr_9066_OFF91, ex:enr_9066_OFF95 ;
+	ex:lastName "Robinson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9067 ex:email "Andrea_Martin@fake.com" ;
+	ex:firstName "Andrea" ;
+	ex:hasEnrollment ex:enr_9067_OFF104, ex:enr_9067_OFF39, ex:enr_9067_OFF50, ex:enr_9067_OFF73, ex:enr_9067_OFF77, ex:enr_9067_OFF81 ;
+	ex:lastName "Martin" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9068 ex:email "Zachary_Watson@fake.com" ;
+	ex:firstName "Zachary" ;
+	ex:hasEnrollment ex:enr_9068_OFF120, ex:enr_9068_OFF122, ex:enr_9068_OFF137, ex:enr_9068_OFF148, ex:enr_9068_OFF42 ;
+	ex:lastName "Watson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9069 ex:email "Tiffany_Walker@fake.com" ;
+	ex:firstName "Tiffany" ;
+	ex:hasEnrollment ex:enr_9069_OFF105, ex:enr_9069_OFF107, ex:enr_9069_OFF134, ex:enr_9069_OFF147, ex:enr_9069_OFF57 ;
+	ex:lastName "Walker" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9070 ex:email "Jessica_Powell@fake.com" ;
+	ex:firstName "Jessica" ;
+	ex:hasEnrollment ex:enr_9070_OFF111, ex:enr_9070_OFF134, ex:enr_9070_OFF155, ex:enr_9070_OFF28, ex:enr_9070_OFF42, ex:enr_9070_OFF65, ex:enr_9070_OFF94 ;
+	ex:lastName "Powell" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9071 ex:email "Jordan_Edwards@fake.com" ;
+	ex:firstName "Jordan" ;
+	ex:hasEnrollment ex:enr_9071_OFF144, ex:enr_9071_OFF154, ex:enr_9071_OFF40, ex:enr_9071_OFF42, ex:enr_9071_OFF56, ex:enr_9071_OFF69, ex:enr_9071_OFF71, ex:enr_9071_OFF72, ex:enr_9071_OFF76 ;
+	ex:lastName "Edwards" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9072 ex:email "Jessica_Martinez@fake.com" ;
+	ex:firstName "Jessica" ;
+	ex:hasEnrollment ex:enr_9072_OFF126, ex:enr_9072_OFF132, ex:enr_9072_OFF19, ex:enr_9072_OFF58, ex:enr_9072_OFF69, ex:enr_9072_OFF84 ;
+	ex:lastName "Martinez" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9073 ex:email "Nicole_Murphy@fake.com" ;
+	ex:firstName "Nicole" ;
+	ex:hasEnrollment ex:enr_9073_OFF105, ex:enr_9073_OFF109, ex:enr_9073_OFF126, ex:enr_9073_OFF48, ex:enr_9073_OFF50, ex:enr_9073_OFF52, ex:enr_9073_OFF64, ex:enr_9073_OFF66 ;
+	ex:lastName "Murphy" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9074 ex:email "Jeremy_Wilson@fake.com" ;
+	ex:firstName "Jeremy" ;
+	ex:hasEnrollment ex:enr_9074_OFF10, ex:enr_9074_OFF113, ex:enr_9074_OFF131, ex:enr_9074_OFF43, ex:enr_9074_OFF59, ex:enr_9074_OFF96 ;
+	ex:lastName "Wilson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9075 ex:email "Kevin_Walker@fake.com" ;
+	ex:firstName "Kevin" ;
+	ex:hasEnrollment ex:enr_9075_OFF102, ex:enr_9075_OFF11, ex:enr_9075_OFF122, ex:enr_9075_OFF15, ex:enr_9075_OFF16, ex:enr_9075_OFF23, ex:enr_9075_OFF29, ex:enr_9075_OFF6, ex:enr_9075_OFF87, ex:enr_9075_OFF97 ;
+	ex:lastName "Walker" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9076 ex:email "Christina_Patterson@fake.com" ;
+	ex:firstName "Christina" ;
+	ex:hasEnrollment ex:enr_9076_OFF1, ex:enr_9076_OFF102, ex:enr_9076_OFF18, ex:enr_9076_OFF19, ex:enr_9076_OFF31, ex:enr_9076_OFF44, ex:enr_9076_OFF8, ex:enr_9076_OFF95 ;
+	ex:lastName "Patterson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9077 ex:email "Erin_Cook@fake.com" ;
+	ex:firstName "Erin" ;
+	ex:hasEnrollment ex:enr_9077_OFF41, ex:enr_9077_OFF43, ex:enr_9077_OFF66, ex:enr_9077_OFF7, ex:enr_9077_OFF77, ex:enr_9077_OFF79, ex:enr_9077_OFF92 ;
+	ex:lastName "Cook" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9078 ex:email "Daniel_Bailey@fake.com" ;
+	ex:firstName "Daniel" ;
+	ex:hasEnrollment ex:enr_9078_OFF0, ex:enr_9078_OFF150, ex:enr_9078_OFF16, ex:enr_9078_OFF17, ex:enr_9078_OFF71 ;
+	ex:lastName "Bailey" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9079 ex:email "Kevin_Cox@fake.com" ;
+	ex:firstName "Kevin" ;
+	ex:hasEnrollment ex:enr_9079_OFF11, ex:enr_9079_OFF111, ex:enr_9079_OFF117, ex:enr_9079_OFF13, ex:enr_9079_OFF154, ex:enr_9079_OFF155, ex:enr_9079_OFF16, ex:enr_9079_OFF4, ex:enr_9079_OFF47, ex:enr_9079_OFF51 ;
+	ex:lastName "Cox" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9080 ex:email "Hannah_Zhao@fake.com" ;
+	ex:firstName "Hannah" ;
+	ex:hasEnrollment ex:enr_9080_OFF101, ex:enr_9080_OFF108, ex:enr_9080_OFF127, ex:enr_9080_OFF149, ex:enr_9080_OFF22, ex:enr_9080_OFF41, ex:enr_9080_OFF85, ex:enr_9080_OFF90, ex:enr_9080_OFF98 ;
+	ex:lastName "Zhao" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9081 ex:email "Travis_Mitchell@fake.com" ;
+	ex:firstName "Travis" ;
+	ex:hasEnrollment ex:enr_9081_OFF10, ex:enr_9081_OFF105, ex:enr_9081_OFF155, ex:enr_9081_OFF24, ex:enr_9081_OFF81 ;
+	ex:lastName "Mitchell" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9082 ex:email "Lauren_Clark@fake.com" ;
+	ex:firstName "Lauren" ;
+	ex:hasEnrollment ex:enr_9082_OFF125, ex:enr_9082_OFF128, ex:enr_9082_OFF148, ex:enr_9082_OFF63, ex:enr_9082_OFF9, ex:enr_9082_OFF96 ;
+	ex:lastName "Clark" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9083 ex:email "Anthony_Li@fake.com" ;
+	ex:firstName "Anthony" ;
+	ex:hasEnrollment ex:enr_9083_OFF1, ex:enr_9083_OFF6, ex:enr_9083_OFF73, ex:enr_9083_OFF81, ex:enr_9083_OFF94 ;
+	ex:lastName "Li" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9084 ex:email "Adam_Cox@fake.com" ;
+	ex:firstName "Adam" ;
+	ex:hasEnrollment ex:enr_9084_OFF107, ex:enr_9084_OFF123, ex:enr_9084_OFF128, ex:enr_9084_OFF129, ex:enr_9084_OFF132, ex:enr_9084_OFF145, ex:enr_9084_OFF154, ex:enr_9084_OFF17, ex:enr_9084_OFF83 ;
+	ex:lastName "Cox" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9085 ex:email "Caitlin_King@fake.com" ;
+	ex:firstName "Caitlin" ;
+	ex:hasEnrollment ex:enr_9085_OFF123, ex:enr_9085_OFF124, ex:enr_9085_OFF23, ex:enr_9085_OFF79, ex:enr_9085_OFF94 ;
+	ex:lastName "King" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9086 ex:email "Joseph_Washington@fake.com" ;
+	ex:firstName "Joseph" ;
+	ex:hasEnrollment ex:enr_9086_OFF144, ex:enr_9086_OFF149, ex:enr_9086_OFF3, ex:enr_9086_OFF42, ex:enr_9086_OFF44, ex:enr_9086_OFF54 ;
+	ex:lastName "Washington" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9087 ex:email "Andrea_Wood@fake.com" ;
+	ex:firstName "Andrea" ;
+	ex:hasEnrollment ex:enr_9087_OFF151, ex:enr_9087_OFF157, ex:enr_9087_OFF58, ex:enr_9087_OFF74, ex:enr_9087_OFF96, ex:enr_9087_OFF97 ;
+	ex:lastName "Wood" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9088 ex:email "Sara_Green@fake.com" ;
+	ex:firstName "Sara" ;
+	ex:hasEnrollment ex:enr_9088_OFF126, ex:enr_9088_OFF133, ex:enr_9088_OFF144, ex:enr_9088_OFF153, ex:enr_9088_OFF17, ex:enr_9088_OFF22 ;
+	ex:lastName "Green" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9089 ex:email "Kelly_Parker@fake.com" ;
+	ex:firstName "Kelly" ;
+	ex:hasEnrollment ex:enr_9089_OFF13, ex:enr_9089_OFF135, ex:enr_9089_OFF137, ex:enr_9089_OFF26, ex:enr_9089_OFF39, ex:enr_9089_OFF58, ex:enr_9089_OFF59, ex:enr_9089_OFF71, ex:enr_9089_OFF88 ;
+	ex:lastName "Parker" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9090 ex:email "Kelsey_Miller@fake.com" ;
+	ex:firstName "Kelsey" ;
+	ex:hasEnrollment ex:enr_9090_OFF102, ex:enr_9090_OFF11, ex:enr_9090_OFF126, ex:enr_9090_OFF15, ex:enr_9090_OFF20, ex:enr_9090_OFF59, ex:enr_9090_OFF62, ex:enr_9090_OFF92, ex:enr_9090_OFF95, ex:enr_9090_OFF96 ;
+	ex:lastName "Miller" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9091 ex:email "Maria_Bailey@fake.com" ;
+	ex:firstName "Maria" ;
+	ex:hasEnrollment ex:enr_9091_OFF108, ex:enr_9091_OFF117, ex:enr_9091_OFF14, ex:enr_9091_OFF141, ex:enr_9091_OFF57, ex:enr_9091_OFF77 ;
+	ex:lastName "Bailey" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9092 ex:email "Hannah_Morgan@fake.com" ;
+	ex:firstName "Hannah" ;
+	ex:hasEnrollment ex:enr_9092_OFF139, ex:enr_9092_OFF53, ex:enr_9092_OFF54, ex:enr_9092_OFF55, ex:enr_9092_OFF8, ex:enr_9092_OFF99 ;
+	ex:lastName "Morgan" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9093 ex:email "Amy_Zhao@fake.com" ;
+	ex:firstName "Amy" ;
+	ex:hasEnrollment ex:enr_9093_OFF1, ex:enr_9093_OFF11, ex:enr_9093_OFF114, ex:enr_9093_OFF118, ex:enr_9093_OFF14, ex:enr_9093_OFF142, ex:enr_9093_OFF23, ex:enr_9093_OFF3, ex:enr_9093_OFF57, ex:enr_9093_OFF58 ;
+	ex:lastName "Zhao" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9094 ex:email "Christina_Qian@fake.com" ;
+	ex:firstName "Christina" ;
+	ex:hasEnrollment ex:enr_9094_OFF130, ex:enr_9094_OFF143, ex:enr_9094_OFF2, ex:enr_9094_OFF23, ex:enr_9094_OFF86, ex:enr_9094_OFF90, ex:enr_9094_OFF93 ;
+	ex:lastName "Qian" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9095 ex:email "Patrick_Anderson@fake.com" ;
+	ex:firstName "Patrick" ;
+	ex:hasEnrollment ex:enr_9095_OFF102, ex:enr_9095_OFF133, ex:enr_9095_OFF149, ex:enr_9095_OFF155, ex:enr_9095_OFF158, ex:enr_9095_OFF26, ex:enr_9095_OFF42, ex:enr_9095_OFF70, ex:enr_9095_OFF93, ex:enr_9095_OFF94 ;
+	ex:lastName "Anderson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9096 ex:email "Maria_Bailey@fake.com" ;
+	ex:firstName "Maria" ;
+	ex:hasEnrollment ex:enr_9096_OFF110, ex:enr_9096_OFF137, ex:enr_9096_OFF154, ex:enr_9096_OFF26, ex:enr_9096_OFF33, ex:enr_9096_OFF52 ;
+	ex:lastName "Bailey" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9097 ex:email "Cody_Brown@fake.com" ;
+	ex:firstName "Cody" ;
+	ex:hasEnrollment ex:enr_9097_OFF0, ex:enr_9097_OFF118, ex:enr_9097_OFF139, ex:enr_9097_OFF140, ex:enr_9097_OFF61, ex:enr_9097_OFF71, ex:enr_9097_OFF9, ex:enr_9097_OFF90, ex:enr_9097_OFF91 ;
+	ex:lastName "Brown" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9098 ex:email "Jessica_Robinson@fake.com" ;
+	ex:firstName "Jessica" ;
+	ex:hasEnrollment ex:enr_9098_OFF1, ex:enr_9098_OFF125, ex:enr_9098_OFF142, ex:enr_9098_OFF23, ex:enr_9098_OFF30, ex:enr_9098_OFF55, ex:enr_9098_OFF88 ;
+	ex:lastName "Robinson" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:stud_9099 ex:email "Stephen_Washington@fake.com" ;
+	ex:firstName "Stephen" ;
+	ex:hasEnrollment ex:enr_9099_OFF115, ex:enr_9099_OFF117, ex:enr_9099_OFF129, ex:enr_9099_OFF133, ex:enr_9099_OFF137, ex:enr_9099_OFF159, ex:enr_9099_OFF20, ex:enr_9099_OFF56, ex:enr_9099_OFF88 ;
+	ex:lastName "Washington" ;
+	rdf:type ex:Person, ex:Student .
+
+ex:uni_UO01 ex:country "England" ;
+	ex:uniName "Oxford University" ;
+	rdf:type ex:University .
+
+ex:uni_UT01 ex:country "Canada" ;
+	ex:uniName "University of Toronto" ;
+	rdf:type ex:University .
+
+ex:uni_UT02 ex:country "Canada" ;
+	ex:uniName "Toronto Metropolitan University" ;
+	rdf:type ex:University .
+
+ex:uni_UW01 ex:country "Canada" ;
+	ex:uniName "University of Waterloo" ;
+	rdf:type ex:University .
+

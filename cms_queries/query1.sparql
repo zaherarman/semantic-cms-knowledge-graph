@@ -1,0 +1,23 @@
+PREFIX ex: <http://utoronto/mie353/zaherarman#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?grade
+WHERE {
+  ?course rdf:type ex:Course .
+  ?course ex:courseCode ?code .
+  FILTER regex(?code, "mie444", "i")
+
+  ?uni rdf:type ex:University .
+  ?uni ex:uniName "University of Toronto"^^xsd:string .
+
+  ?offering rdf:type ex:Offering .
+  ?offering ex:definedBy ?course .
+  ?offering ex:hostedBy ?uni .
+
+  ?enrollment rdf:type ex:Enrollment .
+  ?enrollment ex:isEnrollmentFor ?offering .
+  ?enrollment ex:grade ?grade .
+}
+ORDER BY DESC(?grade)
+LIMIT 1

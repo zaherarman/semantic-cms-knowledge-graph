@@ -1,0 +1,248 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/zaherarman/ontologies/2025/http://example.org/cms_ontology11/untitled-ontology-3/"
+     xml:base="http://www.semanticweb.org/zaherarman/ontologies/2025/http://example.org/cms_ontology11/untitled-ontology-3/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://utoronto/mie353/zaherarman"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#definedBy -->
+
+    <owl:ObjectProperty rdf:about="http://utoronto/mie353/zaherarman#definedBy">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Offering"/>
+        <rdfs:range rdf:resource="http://utoronto/mie353/zaherarman#Course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#hasEnrollment -->
+
+    <owl:ObjectProperty rdf:about="http://utoronto/mie353/zaherarman#hasEnrollment">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Student"/>
+        <rdfs:range rdf:resource="http://utoronto/mie353/zaherarman#Enrollment"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#hostedBy -->
+
+    <owl:ObjectProperty rdf:about="http://utoronto/mie353/zaherarman#hostedBy">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Offering"/>
+        <rdfs:range rdf:resource="http://utoronto/mie353/zaherarman#University"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#isEnrollmentFor -->
+
+    <owl:ObjectProperty rdf:about="http://utoronto/mie353/zaherarman#isEnrollmentFor">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Enrollment"/>
+        <rdfs:range rdf:resource="http://utoronto/mie353/zaherarman#Offering"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#teaches -->
+
+    <owl:ObjectProperty rdf:about="http://utoronto/mie353/zaherarman#teaches">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Professor"/>
+        <rdfs:range rdf:resource="http://utoronto/mie353/zaherarman#Offering"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#worksAt -->
+
+    <owl:ObjectProperty rdf:about="http://utoronto/mie353/zaherarman#worksAt">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Professor"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#country -->
+
+    <owl:DatatypeProperty rdf:about="http://utoronto/mie353/zaherarman#country">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#University"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#courseCode -->
+
+    <owl:DatatypeProperty rdf:about="http://utoronto/mie353/zaherarman#courseCode">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Course"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#courseName -->
+
+    <owl:DatatypeProperty rdf:about="http://utoronto/mie353/zaherarman#courseName">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Course"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#email -->
+
+    <owl:DatatypeProperty rdf:about="http://utoronto/mie353/zaherarman#email">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#firstName -->
+
+    <owl:DatatypeProperty rdf:about="http://utoronto/mie353/zaherarman#firstName">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#gradCourse -->
+
+    <owl:DatatypeProperty rdf:about="http://utoronto/mie353/zaherarman#gradCourse">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Course"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#grade -->
+
+    <owl:DatatypeProperty rdf:about="http://utoronto/mie353/zaherarman#grade">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Enrollment"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#lastName -->
+
+    <owl:DatatypeProperty rdf:about="http://utoronto/mie353/zaherarman#lastName">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#office -->
+
+    <owl:DatatypeProperty rdf:about="http://utoronto/mie353/zaherarman#office">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Professor"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#uniName -->
+
+    <owl:DatatypeProperty rdf:about="http://utoronto/mie353/zaherarman#uniName">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#University"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#year -->
+
+    <owl:DatatypeProperty rdf:about="http://utoronto/mie353/zaherarman#year">
+        <rdfs:domain rdf:resource="http://utoronto/mie353/zaherarman#Offering"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#Course -->
+
+    <owl:Class rdf:about="http://utoronto/mie353/zaherarman#Course"/>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#Enrollment -->
+
+    <owl:Class rdf:about="http://utoronto/mie353/zaherarman#Enrollment"/>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#Offering -->
+
+    <owl:Class rdf:about="http://utoronto/mie353/zaherarman#Offering"/>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#Person -->
+
+    <owl:Class rdf:about="http://utoronto/mie353/zaherarman#Person"/>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#Professor -->
+
+    <owl:Class rdf:about="http://utoronto/mie353/zaherarman#Professor">
+        <rdfs:subClassOf rdf:resource="http://utoronto/mie353/zaherarman#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#Student -->
+
+    <owl:Class rdf:about="http://utoronto/mie353/zaherarman#Student">
+        <rdfs:subClassOf rdf:resource="http://utoronto/mie353/zaherarman#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://utoronto/mie353/zaherarman#University -->
+
+    <owl:Class rdf:about="http://utoronto/mie353/zaherarman#University"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

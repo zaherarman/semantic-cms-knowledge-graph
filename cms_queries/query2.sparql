@@ -1,0 +1,11 @@
+PREFIX ex: <http://utoronto/mie353/zaherarman#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+SELECT ?courseName
+WHERE {
+  ?course rdf:type ex:Course .
+  ?course ex:courseName ?courseName .
+  ?course ex:courseCode ?courseCode .
+
+  FILTER regex(?courseCode, "^.{3}2")
+}
